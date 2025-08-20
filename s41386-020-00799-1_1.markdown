@@ -1,0 +1,483 @@
+﻿[www.nature.com/npp](www.nature.com/npp)![](ncllifch.001.png)
+
+![](ncllifch.002.png)
+
+ARTICLE **OPEN**
+
+Dopamine D2 receptor signaling on iMSNs is required for initiation and vigor of learned actions
+
+Shana M. Augustin [^1], Gabriel C. Loewinger1,2, Timothy J. O Neal3,4, Alexxai V. Kravitz3,5 and David M. Lovinger 1
+
+Striatal dopamine D2 receptors (D2Rs) are important for motor output. Selective deletion of D2Rs from indirect pathway-projecting medium![](ncllifch.004.png) spiny neurons (iMSNs) impairs locomotor activities in a task-speci  c manner. However, the role of D2Rs in the initiation of motor actions in reward seeking and taking is not fully understood, and there is little information about how receptors contribute under different task demands and with different outcome types. The iMSN-D2Rs modulate neuronal activity and synaptic transmission, exerting control on circuit functions that may play distinct roles in action learning and performance. Selective deletion
+
+of D2Rs on iMSNs resulted in slower action initiation and response rate in an instrumental conditioning task, but only when performance demand was increased. The iMSN-Drd2KO mice were also slower to initiate swimming in a T-maze procedural learning task but were unimpaired in cognitive function and behavioral  exibility. In contrast, in a Pavlovian discrimination learning task, iMSN-Drd2KO mice exhibited normal acquisition and extinction of rewarded responding. The iMSN-Drd2KO mice showed performance de  cits at all phases of rotarod skill learning. These  ndings reveal that dopamine modulation through iMSN-D2Rs in  uences the ability to self-initiate actions, as well as the willingness and/or vigor with which these responses are performed. However, these receptors seem to have little in  uence on simple associative learning or on stimulus-driven responding. The loss of normal D2R roles may contribute to disorders in which impaired dopamine signaling leads to hypokinesia or impaired initiation of speci  c voluntary actions.
+
+Neuropsychopharmacology (2020) 45:2087  2097; https://doi.org/10.1038/s41386-020-00799-1
+
+INTRODUCTION
+
+The striatum contributes to decision making, voluntary move- ment, action selection, behavioral  exibility, and dynamic updat- ing during learning [ [1](#_page8_x0.00_y75.87)  [6](#_page8_x0.00_y165.87)]. Among these functions, the striatum supports speci  c aspects of action learning and selection, with roles in learning, including Pavlovian and instrumental condition- ing [[7](#_page8_x0.00_y182.87)  [9](#_page8_x0.00_y227.87)]. To perform these functions, the striatum integrates information from cortical, limbic, and thalamic afferents with dopaminergic inputs that convey reward and salience signals to facilitate actions that maximize desired outcomes [ [5](#_page8_x0.00_y147.87), [10](#_page8_x0.00_y254.87)  [12](#_page8_x0.00_y290.87)]. Dopamine contributes to general locomotor activation and hedonic functions, as well as executive functions involved in decision making and precise temporal action control [ [13](#_page8_x0.00_y308.87)  [19](#_page8_x0.00_y442.87)]. Parkinson s disease (PD) patients suffer severe de  cits in move- ment control and voluntary action initiation due to the loss of nigrostriatal dopamine [ [14](#_page8_x0.00_y335.87), [20](#_page8_x0.00_y460.87)  [22](#_page8_x0.00_y496.87)]. Interestingly, PD patients can often perform movements in response to environmental or physical stimuli [[23](#_page8_x0.00_y514.87)  [25](#_page8_x0.00_y550.87)], indicating that nigrostriatal dopamine most strongly in  uences voluntary movement initiation and performance.
+
+Dopamine modulation of striatal neuronal activity and synaptic transmission in  uences action initiation and termination [ [19](#_page8_x0.00_y442.87),[26](#_page8_x0.00_y577.87)  [29](#_page8_x0.00_y649.87)] and may affect action maintenance and bias future action selection [[30](#_page8_x0.00_y676.87), [31](#_page8_x0.00_y694.87)]. Reduced dopaminergic tone and/or signaling results in
+
+motor de  cits [[32](#_page8_x0.00_y711.87), [33](#_page9_x0.00_y64.87)] and reduced effortful choices in decision making tasks [[17](#_page8_x0.00_y407.87), [34](#_page9_x0.00_y82.87), [35](#_page9_x0.00_y109.87)], suggesting that dopamine plays a critical role in modulating the strength of voluntary actions. Dopamine modulates striatal neuronal function via activation of different receptor subtypes, including the Gi/o-linked D2Rs [[36, ](#_page9_x0.00_y136.87)[37\].](#_page9_x0.00_y163.87) Global D2R deletion results in the reduction, slowing, and decreased initiation of movement [[38, ](#_page9_x0.00_y180.87)[39\].](#_page9_x0.00_y207.87) Pharmacological studies suggest D2R roles in effort-based decision making and  exibility in the face of increasing task demand [ [16](#_page8_x0.00_y380.87), [17](#_page8_x0.00_y407.87), [34](#_page9_x0.00_y82.87), [40](#_page9_x0.00_y243.87)  [45](#_page9_x0.00_y369.87)], and the dopamine system is implicated in the temporal control of action sequences. The speci  c striatal cellular loci of the D2Rs mediating these behaviors is not known. Also, little is known about striatal D2R roles in behavioral responses to conditioned and unconditioned environmental stimuli. Striatal D2Rs are expressed strongly by the indirect pathway-projecting medium spiny neurons (iMSNs) and cholinergic interneurons [[46, ](#_page9_x0.00_y387.87)[47\],](#_page9_x0.00_y414.87) where they modulate neuronal activity as well as local and distal neurotransmitter release. However, D2Rs also modulate neurotransmitter release at cortical and dopaminergic afferents in striatum [[15, ](#_page8_x0.00_y353.87)[46, ](#_page9_x0.00_y387.87)[48\]. ](#_page9_x0.00_y440.87)Targeted deletion of iMSN-D2Rs results in the reduction and decreased speed of motor output in a task-speci  c manner [[49](#_page9_x0.00_y467.87)], and thus these reductions cannot simply be explained by generalized motor impairments. Recent evidence suggests that iMSN-D2Rs can modulate effort and energy expenditure during food foraging
+
+[[50](#_page9_x0.00_y494.87)]. This suggests that iMSN-D2Rs may signal moment-by-moment changes in phasic dopamine induced by reward predictors and/or increased task demand [[51\].](#_page9_x0.00_y512.87)
+
+Despite these  ndings, more information is needed to differ- entiate iMSN-D2R contributions to action initiation and vigor in speci  c tasks from their role in general locomotion. For example, it remains unclear whether iMSN-D2Rs are needed for proper initiation of self-initiated versus stimulus-signaled actions. In addition, there is little information as to whether iMSN-D2R roles in action control vary with positively versus negatively reinforced actions and are related to the effort requirement of the task. Finally, it is not clear if iMSN- D2Rs contribute to associative learning. To address these questions, we used mice in which D2Rs were constitutively removed from iMSNs to investigate the receptor role in action learning, initiation, and execution in self-initiated instrumental and maze learning tasks and stimulus-generated Pavlovian conditioning. Our  ndings indicate distinct roles for iMSN-D2Rs in action initiation in self- initiated tasks independent of task outcome, despite learning being intact. However, slower action initiation was only evident under conditions where increased effort was required for task completion
+
+in the instrumental learning paradigm. In contrast, iMSN-D2Rs appear to contribute very little to acquisition and extinction during simple Pavlovian conditioning. Our  ndings highlight the functional heterogeneity in iMSN-D2R modulation of action control based on factors involved in action initiation and task effort requirements.
+
+MATERIALS AND METHODS
+
+Animals
+
+All experiments and animal care were performed in compliance with the National Institutes of Health Care and Use of Animals guidelines and approved by the Institutional Animal Care and Use Committees of the National Institute on Alcohol Abuse and Alcoholism and the National Institute of Diabetes and Digestive
+
+and Kidney Diseases. Adora2a Cre and Drd2loxP/loxP were purchased from MMRRC (036158-UCD) and Jackson laboratory
+
+(020631), respectively. Drd2loxP/loxP mice, which have a  oxed exon 2 dopamine D2 (Drd2) allele, were bred with Drd2loxP/loxP Adora2a
+
+Cre mice to generate iMSN-Drd2KO mice as previously described [[49](#_page9_x0.00_y467.87), [52](#_page9_x0.00_y530.87), [53](#_page9_x0.00_y557.87)]. Mice were group-housed and maintained on a 12-h light/dark schedule in a temperature and humidity-controlled environment, and given free access to food and water, unless otherwise stated. All experiments were done during the light cycle, except the food preference test. Mice (9  15 weeks) of both sexes were used.
+
+Operant conditioning chambers
+
+Mice were trained in Med Associates (VT, USA) operant chambers, enclosed in sound-attenuating and light-resistant ventilated boxes. Each chamber contained two retractable levers on either side of the food receptacle, in which a food pellet (Bio-Serv, NJ, USA; formula F0071) or 20 l of 20% sucrose solution was delivered. The food receptacle was equipped with a lickometer to measure consumption.
+
+Instrumental self-paced lever-press training
+
+Mice were food restricted to ~90% of their initial body weight for the entire experiment. Mice were  rst trained on a random interval (~60 s) schedule for food delivery. The following day, mice began training with a single lever (left or right counterbalanced for genotype and extended throughout the session) on a  xed-ratio schedule of 1 (FR1) for 5 days followed by a  xed-ratio schedule of 5 (FR5) for 9 days. Training sessions ended after 60min or 30 rewards were earned, whichever occurred  rst. Note that no predictive or discriminative stimuli were included in training, and thus the training and performance was self-initiated and self-paced.![ref2]
+
+Water T-maze test
+
+Mice were tested for short-term spatial and working memory using a water T-maze [[54\],](#_page9_x0.00_y584.87) which consisted of two L-shaped pieces of opaque white acrylic (18.5-cm long, 25-cm tall) placed in a bin (42 23.5cm)  lled with 23 C water, ~13cm deep. The water was made opaque with nontoxic white acrylic paint to prevent mice from seeing the hidden platform, and the T-maze was encircled by white curtains to prevent mice from using contextual cues to navigate. Prior to training, mice were placed in the T-maze and allowed to explore for 60s. The  rst arm each mouse entered was recorded, and the platform was placed in the opposite arm. The following day, acquisition trials began (10 trials/day), where mice were placed at the base of the T-maze and allowed to swim to the platform (5 5 12cm). Each trial lasted 60s, or until mice remained on the platform for 5s. Trials were considered successful if a mouse located the platform within 60s, or otherwise were considered failures. Mice failing to reach the platform within 60s were gently nudged towards the platform and allowed to sit in place for 10s before returning to their cage. All mice were dried off and returned to home cages between trials, with an intertrial interval (ITI) of 10min. Acquisition sessions continued until 80% of the daily trials were successful for 4 consecutive days, at which point individual mice proceeded to reversal learning. Reversal learning trials (10 trials/day) were run identically to acquisition trials, but the location of the hidden platform was reversed for each mouse. Reversal sessions continued until 80% of trials were successful for 2 consecutive days. All trials were video recorded and analyzed using EthoVision XT tracking system (Noldus, Netherlands). Errors were counted if the mice (1) entered the incorrect arm or (2) left the correct arm without locating the platform.
+
+Pavlovian training
+
+Mice were trained in the operant chambers previously described on a cue-induced licking Pavlovian task. The mice were food restricted to ~90% of their initial body weight for the entire experiment. Mice were  rst trained to approach/consume sucrose on a 90s random delivery schedule. Next, mice were trained for 15 daily sessions by pairing presentation of a conditioned stimulus (CS+) with sucrose delivery.
+
+A non-reward-paired conditioned stimulus (CS −) was also presented. Each training session (~1h) consisted of 24 trials (12 reinforced CS+/12 non-reinforced CS−) of a 20-s presentation of either a 3-kHz tone or white noise (70dB) presented on a pseudorandom ITI of 90s with 12-s step increments. For half the mice, the tone was the CS + and the white noise was the CS −, while the remaining mice received the opposite contingency. For CS+ presentation, the sucrose was delivered twice during two of the  rst three 5-s epoch in a pseudorandom sequence determined
+
+by the computer. Sucrose was not delivered during the last 5-s epoch to ensure that there was enough time for sucrose consumption during the CS + presentation. Sucrose delivered during the  rst 5-s epoch was delayed 3s. Trials were not initiated by the mice, nor were the sucrose deliveries contingent on their behavior. After 15 conditioning sessions, an extinction test was given that was similar to the conditioning sessions except for the absence of sucrose delivery during the CS +. Licks and head entries into the sucrose port during the CS +, CS−, and ITI during the Pavlovian sessions and extinction test were measured to assess learning.
+
+Accelerating rotarod
+
+Mice were habituated to a static rotarod (Med Associates), then, trained for 7 days with four trials per day on an accelerating rotarod (4  40rpm in 300s). The ITI was 5min. The latency to fall was recorded. The trial was terminated at 300s or if the mouse held onto the rod for one complete rotation.
+
+Neuropsychopharmacology (2020) 45:2087 2097
+
+Dopamine D2 receptor signaling on iMSNs is required for initiation and... SM Augustin et al.
+
+2091![ref3]
+
+Statistical analysis
+
+Statistical tests were performed in GraphPad Prism, using repeated-measure ANOVA with the post hoc Sidak s test for multiple factors comparison and student s t tests when appro- priate. Results were considered signi  cant if p <0.05. Averaged data are presented as mean–SEM.
+
+RESULTS
+
+iMSN-D2R deletion slows  lever press responding at higher cost, and impairs action initiation
+
+Mice carrying a loxP-  anked Drd2 gene were bred with Adora2A Cre+ /− mice to generate iMSN-selective D2R knockout mice (iMSN-
+
+Drd2KO) and the appropriate littermate controls (Drd2loxP/loxP). Our group and others have shown that this breeding scheme results in
+
+80  90% reduction in striatal Drd2 mRNA expression [[49](#_page9_x0.00_y467.87), [53](#_page9_x0.00_y557.87)]. In striatum, there was decreased striatal D2R immunoreactivity as would be expected for loss of the major cellular source of D2Rs in this region. No immunoreactivity reduction was observed in the midbrain, an area that expresses high levels of D2R but not Adora2A Cre [\[55](#_page9_x0.00_y602.87)] (Fig. S1).
+
+We trained the iMSN-Drd2KO and littermate Drd2loxP/loxP mice to press a lever for food reward on  xed-ratio schedules, FR1 and FR5. However, as the cost of reward increased under the FR5 schedule, the iMSN-Drd2KO mice pressed less (Fig.[1](#_page3_x24.00_y743.87)a, RM ANOVA, main effect of genotypes F1,11 = 6.78, p = 0.02; FR5 training genotype interaction F8,88 = 1.26, p = 0.28) and at a slower rate, for food reward (Fig. [1](#_page3_x24.00_y743.87)b, RM ANOVA, main effect of genotypes F1,11 = 11.24, p = 0.006; FR5 training genotype inter- action F8,88 = 1.24, p = 0.29). There was a signi  cant escalation of
+
+lever-press rate on the FR5 schedule in the Drd2loxP/loxP later in training compared to the start of FR5 (t-test, p <0.05 Day 8, p > 0.05 Day 2  7, 9). This level of escalation was not seen in the iMSN- Drd2KO mice (t-test, Day 2  9 p >0.05). To further understand the effects of iMSN-D2R signaling on the initiation of lever pressing, we quanti  ed the latency to initiate the  rst press. There was a negligible increase in the latency to press the lever on the FR1 schedule in iMSN-Drd2KO mice relative to Drd2loxP/loxP mice (Fig.[1](#_page3_x24.00_y743.87)c,t-test, p >0.05). The de  cit was more pronounced and was signi  cant on the FR5 schedule (Fig. [1](#_page3_x24.00_y743.87)c; t-test, p <0.0001). On the FR1 schedule, there was no difference in total lever presses (Fig.[1](#_page3_x24.00_y743.87)a, RM ANOVA main effect of genotypesF1,11 = 0.01,p = 0.92; FR1 training genotype interaction F4,44 = 0.18, p = 0.95) but a small interaction for lever press responding across training (Fig. [1](#_page3_x24.00_y743.87)b, RM main effect of genotypes F1,11 = 1.07, p = 0.32; FR1 training genotype interaction F4,44 = 3.09, p = 0.03) between genotypes. The latency to initiate lever pressing decreased with training in the
+
+Drd2loxP/loxP on the FR1 (Fig.[1](#_page3_x24.00_y743.87)d, FR1t-test, p <0.05) and not on the FR5 schedule (Fig.[1](#_page3_x24.00_y743.87)d, FR5t-test, p >0.05). The iMSN-Drd2KO mice decreased their latency to initiate lever-pressing behavior on the FR1 (Fig.[1](#_page3_x24.00_y743.87)e, t-test, p <0.01), but not on the FR5 schedule (Fig. [1](#_page3_x24.00_y743.87)e, t-test, p >0. 05). On Day 1 of FR1 training, the iMSN-Drd2KO mice
+
+took longer to initiate lever pressing compared to Drd2loxP/loxP (Fig.[1](#_page3_x24.00_y743.87)d, e, t-test, p <0.05). Across multiple days of FR training, the
+
+Drd2[loxP/lo](#_page3_x24.00_y743.87)xP mice signi  cantly decreased their latency to  rst lever press on the last day of FR5 training compared to the beginning of FR1 training (Fig.[1](#_page3_x24.00_y743.87)d, t-test, p <0.01), suggesting that exploratory behavior contribution is minimal and/or signi  cantly reduced after multiple training days. A similar pattern is seen in the iMSN- Drd2KO mice, with a signi  cant decrease in the latency to initiate lever-pressing behavior from the  rst day of FR1 compared to the last day of FR5 training (Fig. [1](#_page3_x24.00_y743.87)e, t-test, p <0.01). In the iMSN- Drd2KO mice, latency to  rst press was similar to that observed at the end of FR1 training and did not decrease further during FR5 training (Fig. [1](#_page3_x24.00_y743.87)e, t-test, p >0.05), remaining higher than in
+
+Drd2loxP/loxP mice. We also examined the latency to press following reward retrieval (Fig. [1](#_page3_x24.00_y743.87)f, g). The iMSN-Drd2KO mice took more time to initiate a new lever-pressing sequence on the
+
+FR5 schedule (Fig. [1](#_page3_x24.00_y743.87)g, RM ANOVA, main effect of genotypes F1,11 = 11.12,p = 0.0067), and this delayed initiation persisted with
+
+no improvement during training (RM ANOVA main effect of FR5 training F8,88 = 1.17, p = 0.33). There was no signi  cant difference between groups during FR1 training (Fig. [1](#_page3_x24.00_y743.87)f, RM ANOVA main effect of genotypes F1,11 = 2.55, p = 0.14), although the latency was a bit longer on the last few days of FR1 training. There was a sign  cant effect of training (RM ANOVA main effect of FR1 training F4,44 = 4.58, p = 0.004). The iMSN-Drd2KO mice also had longer inter-press intervals on the FR5 (Fig. [1](#_page3_x24.00_y743.87)h, t-test, p <0.0001), but not the FR1 schedule (Fig. [1](#_page3_x24.00_y743.87)h, t-test, p >0.05). The length of time to complete a  ve-press sequence on the FR5 schedule was increased in the iMSN-Drd2KO mice (Fig. [1](#_page3_x24.00_y743.87)i, t-test, p <0.0001). Also, the iMSN-Drd2KO mice completed fewer FR5 sequences than
+
+the Drd2loxP/loxP mice (Fig. [1j,](#_page3_x24.00_y743.87) t-test, p <0.001). On the FR1 sche- dule, all mice earned maximum reward pellets per session (Fig. [1](#_page3_x24.00_y743.87)k, t-test, p >0.05). However, iMSN-Drd2KO mice decreased the number of pellets earned on the higher cost FR5 schedule
+
+compared to Drd2loxP/loxP mice (Fig. [1k,](#_page3_x24.00_y743.87) t-test, p <0.0001).
+
+To ensure that differences in lever-press behavior were not driven
+
+by reduced preference, a food pellet preference test was administered. Both genotypes preferred food reward over standard chow to a similar degree in this test (Fig. S4, t-test, p >0.05). As an additional measure of learning, the latencies between the lever press and reward retrieval were compared between genotypes. As training progressed and the animals learned the contingency, one would expect a decrease in the reward retrieval time. Indeed, the latency to retrieve reward following lever press(s) decreased with training (Fig. [1](#_page3_x24.00_y743.87)l, RM ANOVA main effect of trainingF3,30 = 11.13, p < 0.0001). There was no signi  cant difference in the latencies to retrieve reward after lever press(s) between genotypes (Fig. [1](#_page3_x24.00_y743.87)l, RM ANOVA training genotype interaction F3,30 = 2.78, p= 0.06). These results indicate that iMSN-D2Rs play a critical role in determining the pace of self-initiated responding in an effort-dependent manner.
+
+Action initiation is impaired in a spatial memory task in iMSN- Drd2KO mice
+
+It was previously demonstrated that iMSN-Drd2KO mice can learn speci  c behaviors, suggesting that iMSN-D2Rs contribute to task- speci  c de  cits and not generalized motor de  cits [[49](#_page9_x0.00_y467.87)]. Those authors also noted that iMSN-Drd2KO mice showed no de  cits in the forced swim assay, despite a profound bradykinesia in the open  eld. Consistently, iMSN-Drd2KO mice showed no de  cits in the forced swim test (Fig. S5). We took advantage of this to avoid the confound of the motor impairment on tests of learning and tested the spatial learning ability of these mice using a water submerged T- maze test (Fig. [2](#_page4_x24.00_y560.87)a). During the acquisition phase, the iMSN-Drd2KO mice took longer to reach the escape platform across the training days (Fig. [2](#_page4_x24.00_y560.87)b, c, RM ANOVA main effect of day F2,26 = 8.71,p = 0.0013, main effect of genotype F1,13 = 22.28,p = 0.0004, day genotype interaction, F2,26 = 9.88, p = 0.0006). How- ever, the iMSN-Drd2KO mice did not make more errors than the
+
+Drd2loxP/loxP mice (Fig. [2](#_page4_x24.00_y560.87)d, RM ANOVA main effect of genotype F1,13 = 1.08, p = 0.32). Rather, the iMSN-Drd2KO mice took longer
+
+to initiate each trial than Drd2 loxP/loxP (Fig. [2](#_page4_x24.00_y560.87)e, RM ANOVA main effect of genotype F1,13 = 29.42, p = 0.0001). Once swimming was initiated, the iMSN-Drd2KO mice completed the trials in similar
+
+time as Drd2loxP/loxP (Fig. S6), con  rming that the de  cit in task performance was not due to a motor impairment or learning impairment, but was speci  c to the initiation of swimming at the start of the trial. This delay in action initiation worsened with increased training (RM ANOVA main effect of day F2,26 = 20.07, p <0.0001, day genotype interaction, F2,26 = 15.08, p <0.0001). Mice were then trained in a reversal version of the task in which the location of the rewarded arm was switched. During reversal, a similar pattern emerged, where iMSN-Drd2KO mice took longer to
+
+reach the new escape platform than Drd2loxP/loxP mice (Fig.2[f, ](#_page4_x24.00_y560.87)RM ANOVA main effect of genotype F1,13 = 32.19, p <0.0001). The![ref1]
+
+Neuropsychopharmacology (2020) 45:2087 2098
+
+![](ncllifch.007.jpeg)
+
+Fig. 1 iMSN-D2R deletion produces de  cits in instrumental lever-press performance. a iMSN-Drd2KO (n = 6; orange circles) mice displayed decreased lever presses compared to Drd2 loxP/loxP (n = 7, gray circles) mice in the FR5 component of an escalating  xed-ratio scheduled task.
+
+b The rate of responding was also decreased during FR5 learning and performance in the iMSN-Drd2KO mice. c  e iMSN-Drd2KO mice had increased latency to initiate lever-pressing behavior at the beginning of each session and f, g after reward retrieval. h The iMSN-Drd2KO mice had longer inter-press interval, i, j took longer to complete  ve sequential presses and completed fewer sequences than controls on an
+
+FR5 schedule. k iMSN-Drd2KO mice earned fewer pellets on the FR5 schedule. l However, the iMSN showed similar reward retrieval times after lever press(es). Data expressed as mean–SEM. \*\*\*\*p <0.0001, \*\*\*p <0.001, \*\*p <0.01, \*p <0.05, including post hoc tests.
+
+![ref2]<a name="_page3_x24.00_y743.87"></a> Neuropsychopharmacology (2020) 45:2087 2097
+
+
+Dopamine D2 receptor signaling on iMSNs is required for initiation and... SM Augustin et al.
+
+2097![ref3]
+
+![](ncllifch.008.jpeg)
+
+Fig. 2 iMSN-Drd2KO mice show delayed action initiation in a cognitive task. a Schematic diagram of the water T-maze. b Representative heat maps across days during the acquisition (initial) training of both genotypes. c Average time to complete trials across training days for the
+
+Drd2loxP/loxP (gray bar; n = 6) and iMSN-Drd2KO (orange bar; n = 9) mice during the acquisition phase. d Total number of errors. e Latency to leave entry (start) arm. f Average time to complete trials during reversal learning training. g Total number of errors and h latency to leave entry
+
+position to  nd new escape platform. Data displayed as –SEM.
+
+Neuropsychopharmacology (2020) 45:2087 2097
+Dopamine D2 receptor signaling on iMSNs is required for initiation and... SM Augustin et al.
+
+2093![ref3]
+
+<a name="_page4_x24.00_y560.87"></a>iMSN-Drd2KO mice did not improve across days (RM ANOVA main effect of day F = 1.94, p = 0.1875), but the iMSN-Drd2KO mice
+
+learned similarly1,13to Drd2loxP/loxP (Fig.[2](#_page4_x24.00_y560.87)g, RM ANOVA; main effect of genotype F1,13 = 0.02, p = 0.8839). The iMSN-Drd2KO mice dis-
+
+played a similar de  cit as seen during initial learning, in which these mice took longer to initiate swimming to the new location (Fig. [2](#_page4_x24.00_y560.87)h, RM ANOVA; main effect of genotypeF1,13 = 32.19, p < 0.0001). Collectively, the results indicate that action initiation in the iMSN-Drd2KO is impaired, while learning and cognitive
+
+`  `exibility are intact.
+
+Pavlovian acquisition and extinction learning are intact in iMSN- Drd2KO mice
+
+To investigate whether the response/action initiation slowing seen in self-initiated tasks was associated with task demand or conditioning paradigm, we trained iMSN-Drd2KO mice in a Pavlovian paradigm, in which cue presentation signaled sucrose
+
+availability. Very little movement was required in this task. Mice were trained on an auditory CS task with two 20-s cues, one of which predicted reward delivery (CS+) and the other did not (CS −) (Fig.[3](#_page5_x24.00_y670.87)a). Both genotypes learned to discriminate cue presentations. Consumption of CS+-paired sucrose reward proved to be a more reliable measurement of learning than head entries (Fig. S7). Total consumption during the CS + increased with training compared to a lower level of stable CS− responding in both genotypes (Fig. [3](#_page5_x24.00_y670.87)b, c,
+
+Drd2loxP/loxP, RM ANOVA main effect of trainingF = 10.29,
+
+3\.91,78.21
+
+p <0.0001, main effect of cue presentation F1,20 = 239.5, p <0.0001; training cue interaction, F14,280 = 12.11, p <0.0001; iMSN-Drd2KO, main effect of training F5.627,101.3 = 5.12, p= 0.0002, main effect of cue presentation F1,18 = 124.4, p <0.0001; training cue interac- tion, F14,252 = 6.11, p <0.0001) during Pavlovian acquisition. Total CS+-associated reward consumption per session and frequency of
+
+consumption were higher in Drd2loxP/loxP mice than in iMSN-Drd2KO (Fig.[3](#_page5_x24.00_y670.87)b, c, total consumption: Drd2 loxP/loxP 891–50.74, iMSN-Drd2KO![ref1]
+
+Neuropsychopharmacology (2020) 45:2087 2098
+
+![](ncllifch.009.jpeg)
+
+Fig. 3 iMSN-D2R deletion does not impair the Pavlovian acquisition and extinction learning. a CS task schematic diagram. CS + cue presentation signaled sucrose reward availability. Only during the patterned light blue area (Epoch 1  3) was sucrose delivered twice during CS+ presentation. Sucrose was not delivered during the last epoch, dark blue area. No sucrose deliveries were made during CS − cue presentation. Licks were recorded during the CS +, CS− , and ITI trial periods. b, c Total licks across training session for CS + and CS− for the
+
+Drd2loxP/loxP (n = 11; gray circles) and iMSN-Drd2KO (n = 10; orange circles) mice. d, e Average licks per minute during CS presentations (blue vertical bars), CS+ and CS-, and the ITI trial periods (white vertical bars- black circles) for day 1 and 15 of Pavlovian conditioning (Pav) and extinction-day 16 (Ext) in both genotypes. Data shown as –SEM. ITI = intertrial interval.
+
+
+<a name="_page5_x24.00_y670.87"></a>700.2–38.19; t-test, p<0.01, RM ANOVA main effect of training F19,266 = 14.23, p <0.0001; consumption frequency: see Fig. S8). There was no genotype difference in the time it took mice to approach the food receptacle and initiate licking (Fig. S9, RM ANOVA main effect of genotype F1,19 = 0.81,p= 0.38), indicating no slowed movement in this low-motor-demand task. Distinct patterns![ref2]
+
+of CS+ responding emerged after 15 days of conditioning compared to Day 1 in both genotypes (Fig. [3](#_page5_x24.00_y670.87)d, e). Even on Day 1, both genotypes increased their licks/min during CS + versus CS−
+
+trials (Drd2loxP/loxP, RM ANOVA main effect of cue presentation F1,20 = 42.36, p <0.0001; iMSN-Drd2KO, RM ANOVA main effect of cue presentation F1,18 = 40.87, p <0.0001). There was no signi  cant
+
+Neuropsychopharmacology (2020) 45:2087 2097
+
+
+Dopamine D2 receptor signaling on iMSNs is required for initiation and... SM Augustin et al.
+
+2097![ref3]
+
+![](ncllifch.010.jpeg)
+
+Fig. 4 Targeted deletion of iMSN-D2Rs impairs skill learning. Latency to fall from the accelerating rotarod in the Drd2 loxP/loxP (n = 8, gray circles) and iMSN-Drd2KO (n = 9, orange circles) mice within trials ( a) and averaged trials ( a) across days. Error bars = SEM.
+
+Neuropsychopharmacology (2020) 45:2087 2097
+Dopamine D2 receptor signaling on iMSNs is required for initiation and... SM Augustin et al.
+
+2095![ref3]
+
+<a name="_page6_x24.00_y271.87"></a>difference in CS+-associated licks/min early (trials 1  5) compared to late in training (trials 8  12) on Day 1 in the iMSN-Drd2KO (early
+
+154\.1–27.93; late 170.5–11.55, t-test, p >0.05) and Drd2loxP/loxP (early 108.8–27.33; late 185.5–26.33, t-test, p>0.05) mice. In addition, CS+-associated responding was similar between geno-
+
+types across the trials (Drd2 loxP/loxP, 145.0–18.23; iMSN-Drd2KO, 162.0–12.05, t-test, p >0.05). On Day 15, consummatory rates were higher during the CS + (Fig.[3](#_page5_x24.00_y670.87)d, e; blue region) compared to Day 1
+
+in both the iMSN-Drd2KO (234.8–14.23, t-test, p= 0.002) and Drd2loxP/loxP (285.9–11.47, t-test, p <0.0001) mice. Although the
+
+data indicate that iMSN-Drd2KO mice have learned the contingency associated with CSs, the frequency of consummatory behavioral responding was lower in the iMSN-Drd2KO mice on Day 15
+
+compared to Drd2loxP/loxP (t-test, p <0.05).
+
+Since both genotypes discriminated between the CS + and CS−, we examined extinction learning to differentiate conditioning from habitual responding. During extinction, conditioned sucrose seeking was measured by presenting the CS +/CS− without reward delivery. There was a signi  cant reduction in the total CS +-associated consumption during extinction on Day 16 testing compared to the
+
+last day of Pavlovian conditioning (Day 15) in both genotypes (Fig. [3](#_page5_x24.00_y670.87)d, e; Drd2loxP/loxP, 54.77–10.17, t-test, p<0.0001; iMSN-
+
+Drd2KO, 82.36–15.58, t-test, p <0.0001), and this reduction was similar across genotypes (t-test, p>0.05). Overall, there was a decrease in the frequency to consume, and consumption during extinction in response to the former CS +, suggesting that the iMSN- D2R deletion may not play a role in Pavlovian extinction.
+
+Skill learning is impaired in iMSN-Drd2KO mice
+
+To determine if iMSN-Drd2KO mice show altered skill learning, we examined the performance of Drd2loxP/loxP and iMSN-Drd2KO mice
+
+on the accelerating rotarod. As published [[49\], ](#_page9_x0.00_y467.87)the iMSN-Drd2KO mice showed impaired performance on the rotarod compared to
+
+Drd2loxP/loxP mice (Fig. [4](#_page6_x24.00_y271.87)a, RM ANOVA; main effect of trial latency F27,405 = 5.35, p <0.0001; main effect of genotype F1,15 = 41.67, p <0.0001, trial latency genotype interaction, F27,405 = 3.440,p < 0.0001). The iMSN-Drd2KO mice showed decreased latency to fall on all trials across training (Fig. [4](#_page6_x24.00_y271.87)b, RM ANOVA; main effect of genotype F1,6 = 40.01, p = 0.0007). These  ndings indicate that iMSN-D2Rs may be important in action learning, including  ne motor control.
+
+DISCUSSION
+
+Among the proposed roles for striatal dopamine and dopamine receptors is control of action learning and performance. We
+
+sought to determine if iMSN-D2Rs contribute to these behaviors using several tasks that involve different actions, with different task demands and outcomes. The tasks were chosen based on striatal involvement, as well as roles for dopamine, in instrumental and Pavlovian learning, and variants of the water maze task. Use of the separate tasks allowed us to determine if impairments were speci  c to behaviors driven by positive reinforcement (instru- mental and Pavlovian conditioning) versus negative reinforcement (water maze). We speci  cally chose self-paced instrumental conditioning as this task requires animals to initiate action sequences without the aid of predictive stimuli, and thus might be especially susceptible to impairment of mechanisms involved in controlling effort. Self-initiated actions are also impaired in PD patients and dopamine-depleted animals and thus we could also determine if iMSN-D2Rs might have roles that are disrupted in these depleted states. Our  ndings, and previous studies [[49](#_page9_x0.00_y467.87), [50](#_page9_x0.00_y494.87), [52](#_page9_x0.00_y530.87)] indicate that the major role of iMSN-D2Rs is in action vigor and initiation, and this role becomes more prominent with greater task demand requirements.
+
+In the self-paced instrumental task, the observation that lever- pressing was altered under the FR5, but not the FR1 schedule, indicates that iMSN-D2Rs are not required for learning or performing a new action but are recruited when the effort required to obtain reward is increased. These  ndings may also indicate that iMSN-D2Rs are necessary for sustaining repetitive actions. The increased latency to initiate lever-press sequences in the instrumental task and swimming toward the goal in the water maze task also supports a role for iMSN-D2Rs in action initiation. This idea aligns with the  ndings in open-  eld experiments where the mice show less movement initiation and overall movement. Thus, these mice show hypokinesis, slowness  and decreased action initiation regardless of the motivational aspects of the task.
+
+Our  ndings may also be consistent with a recent study indicating altered responding in a home cage progressive ratio (PR) task [\[50](#_page9_x0.00_y494.87)], indicating that iMSN-D2Rs can override thrifty behaviors [[50](#_page9_x0.00_y494.87)]. However, we did not observe reduced responding or breakpoint in a single-session PR task (Fig. S3). The differences in the PR tasks likely account for the different effects of iMSN-D2R knockout. In the Mourra et al. study, mice obtained all their food via the PR task in their home cage. The PR contingency was reset if mice failed to make the requisite number of responses, allowing them to obtain food at a lower response cost after the reset. This appears to be the case in the iMSN-Drd2KO mice. In the present study, the single-session PR task ended when mice failed to make the requisite responses within 1h. The task demand in this PR design requires eventual high effort in both groups of mice,![ref1]
+
+Neuropsychopharmacology (2020) 45:2087 2098
+
+perhaps obscuring small differences in response rate under very- high-demand circumstances. The  ndings from Mourra et al. and the present study have the common feature that responding is slower under conditions in which animals experience a higher- demand task. In our FR5 paradigm, this experience is likely evident early in training, as mice increase their pressing rate above FR1 levels during Day 1 of FR5 training. In the home cage, continuous PR task used by Mourra et al. [[50](#_page9_x0.00_y494.87)], the increased demand and alternative resetting strategy become evident only after break- points have been achieved. Nonetheless, in both tasks animals decrease response rate when faced with the greater effort requirement. The view that this represents thriftier behavior makes sense in the context of responding for food reward, although the strategy is less than optimal in the FR5 task as iMSN- Drd2KO mice never receive as many rewards as controls even after several days of FR5 training. Thus, loss of signaling by this receptor can result in suboptimal thrift. Alternatively, receptor loss may simply set an effort (i.e., response rate) barrier beyond which animals cannot work, and this will result in suboptimal action production in a task with set criteria, but not when animals have the option to revert to an easier path to reward. It should also be noted that slowed responding and action initiation extends beyond the case when mice are seeking food, as receptor loss clearly slows actions driven, at least in part, by negative reinforcement in the water T-maze task. Overall, our  ndings indicate that the iMSN-D2Rs are required to invigorate self- initiated behavior in a variety of settings, consistent with past pharmacological studies that could not target a speci  c cellular D2R population [[16](#_page8_x0.00_y380.87)].
+
+The response rate decrease in the iMSN-Drd2KO mice in the instrumental task indicates that the receptor regulates the vigor with which animals carry out a newly learned behavior. The observation that slower action initiation was only seen with increased task demand indicates that iMSN-D2Rs may contribute to neuronal signals involved in anticipation of the effort necessary
+
+to complete a task [[56, ](#_page9_x0.00_y629.87)[57\],](#_page9_x0.00_y656.87) as well as the action execution itself. Indeed, the  ndings of Mourra and coworkers indicate that iMSN- Drd2KO mice restart PR tasks at higher rates than controls (i.e., show lower breakpoint), and this resetting appears to be enhanced with increasing PR task demand [ [50](#_page9_x0.00_y494.87)]. This  nding is consistent with iMSN-D2R involvement in enhancing the effort needed for task completion once requirements are understood. In fact, some iMSN-Drd2KO mice showed large increases in the IPI on the last day of FR5 training, which may be indicative of giving up (Fig. S2). The observation that iMSN-Drd2KO mice earn fewer rewards when the cost is increased might suggest a reduction in
+
+the motivation to work for food reward. However, we didn t observe reduced breakpoint in a single-session PR task (Fig. S3). Thus, it is the decrease in effort (i.e., response rate) under higher task demand that accounts for altered performance.
+
+Mice lacking iMSN-D2Rs showed little impairment in either learning or performance in the Pavlovian paradigm despite the proposed roles of dopamine in reward-based learning [58[\]. Stu](#_page9_x0.00_y683.87)dies
+
+of PD patients and dopamine-depleted animals [ [22](#_page8_x0.00_y496.87), [59](#_page9_x0.00_y700.87)  [64](#_page9_x0.00_y163.87)] indicate that loss of dopaminergic transmission impairs self- initiated actions while actions associated with speci  c environ- mental events are spared. The lack of performance de  cits in the Pavlovian task is consistent with a role for dopamine in self- initiated, well-learned actions. However, the lack of impairment of learning in the iMSN-Drd2KO mice is somewhat surprising given the evidence that iMSNs encode and regulate reward and aversion-based responses [ [65](#_page9_x0.00_y189.87)  [67](#_page9_x0.00_y234.87)]. In addition, the activity of dopaminergic neurons provides a well-known reward prediction error signal [[10](#_page8_x0.00_y254.87)], iMSNs respond to outcome presentation in Pavlovian conditioning [[67\],](#_page9_x0.00_y234.87) CS-induced dopamine increases are observed following Pavlovian conditioning [[68\],](#_page9_x0.00_y261.87) and dopaminergic neuron activation produces Pavlovian learning by providing both incentive value and movement invigoration signals [69[, 70](#_page9_x0.00_y288.87)[\]. ](#_page9_x0.00_y315.87)Our![ref2]
+
+  ndings indicate that the iMSN-D2Rs have no role in the former process, and only a limited role in the latter function for a well- learned CS-driven behavior. This  nding also agrees with the observations of Kelly et al. [[39](#_page9_x0.00_y207.87)]. There is evidence that different dopaminergic inputs and striatal subregions have larger roles in different types of conditioning, with the ventral tegmental-nucleus accumbens (NAc) systems playing a prominent role in Pavlovian associations and the dorsal striatum (DS) controlling instrumental action learning and production [ [5](#_page8_x0.00_y147.87), [58](#_page9_x0.00_y683.87), [71](#_page9_x0.00_y333.87)  [73](#_page9_x0.00_y378.87)]. A recent study indicated that D2Rs act to re  ne discrimination learning in a Pavlovian task via a role in plasticity at synapses onto iMSN [[73\]. ](#_page9_x0.00_y378.87)There appeared to be no D2R role in acquisition or extinction, consistent with our  ndings. It must be noted that these investigators did not explicitly examine the role of iMSN-D2Rs in this learning de  cit, and it is known that D2Rs on cholinergic neurons can in  uence plasticity at iMSN synapses [[53](#_page9_x0.00_y557.87),[74](#_page9_x0.00_y405.87)]. We must emphasize that our  ndings cannot be extrapolated to indicate no role for iMSN-Drd2KOs in associative learning. We have simply provided evidence that basic instrumental and Pavlovian associa- tions, as well as Pavlovian extinction, are intact with receptor loss.
+
+The de  cits in the rotarod task might suggest a learning- related role for iMSN D2 receptors in agreement with published
+
+`  `ndings [[49](#_page9_x0.00_y467.87)] that mice lacking these receptors do not improve their performance over several days of training in this skill. However, this task requires constant physical exertion and thus
+
+it is dif  cult to disentangle learning from effort. Notably, we did not observe a de  cit in rotarod performance in the iMSN- Drd2KO mice on the  rst training day, only on subsequent days, consistent with the observation in other tasks that the performance of these mice plateaus at some level of task demand. In contrast, a previous study found a de  cit in initial rotarod performance [3[9\].](#_page9_x0.00_y207.87) However, this is most likely due to the procedures used, as this group provided mice with experience at
+
+a  xed speed prior to training on the accelerating version of the task, giving the wild-type mice opportunity to improve, while we only habituated mice to an immobile rod prior to training. The
+
+`  `ndings in the rotarod task supp ort the idea that iMSN-D2Rs regulate the effort that mice will expend in a movement-based task. However, it would be interesting to examine performance
+
+in a skill-learning task in which learning can more easily be distinguished from performance.
+
+The most prominent physiological consequence of the loss of iMSN-D2Rs is removal of the suppression of GABA release at synapses in the Globus Pallidus external segment (GPe) and at local collaterals in striatum. The net effect on striatal output of this loss will be increased indirect pathway output relative to the direct pathway due to enhanced GABAergic inhibition in GPe and increased collateral inhibition of direct pathway MSNs (dMSNs) [[49](#_page9_x0.00_y467.87)]. These mechanisms have been implicated in bradykinesia observed in the iMSN-Drd2KO mice [\[49](#_page9_x0.00_y467.87)]. However, iMSN-D2Rs have other cellular roles, including inhibition of adenylyl cyclase/ cAMP production. Activation of cAMP signaling increases iMSN activity [[75](#_page9_x0.00_y432.87)], and thus the loss of D2 suppression of signaling would likely increase iMSN/indirect pathway output. However, Lemos and coworkers observed decreased activity of both d- and iMSNs in the iMSN-Drd2KO mice[ \[49](#_page9_x0.00_y467.87)]. Thus, the changes in striatal activity with iMSN-D2R loss are more complicated than predicted by changes in cAMP actions, and likely involve greater collateral inhibition of the dMSNs. Nonetheless, the decreased GPe neuronal activity in these mice is consistent with increased indirect pathway function [[49](#_page9_x0.00_y467.87)]. The D2 inhibition of cAMP signaling also contributes to short-term modulation and plasticity at glutamatergic synapses that result in decreased activation of iMSNs [ [48](#_page9_x0.00_y440.87), [53](#_page9_x0.00_y557.87), [76](#_page9_x0.00_y467.87)  [79](#_page9_x0.00_y548.87)]. Losing this iMSN-D2R modulation and plasticity would also enhance indirect pathway output. The iMSN-D2R in  uence on LTD at glutamatergic synapses may contribute to action learning and performance. However, our  ndings indicate that simple associa- tive learning was not altered in the iMSN-Drd2KO mice,
+
+Neuropsychopharmacology (2020) 45:2087 2097
+
+
+Dopamine D2 receptor signaling on iMSNs is required for initiation and... SM Augustin et al.
+
+2097![ref3]
+
+suggesting that this mechanism has minimal overall in  uence on REFERENCES
+
+<a name="_page8_x0.00_y75.87"></a>task learning, or that LTD has a larger in  uence on action 1. Balleine BW, Liljeholm M, Ostlund SB. The integrative function of the basal initiation/performance or more complex associations such as ganglia in instrumental conditioning. Behav Brain Res. 2009;199:43  52.
+
+those studied by Iino et al. [ [73](#_page9_x0.00_y378.87)]. iMSN-D2Rs may have important 2. Graybiel AM, Aosaki T, Flaherty AW, Kimura M. The basal ganglia and adaptive roles in patterning and speci  city of striatal output needed for motor control. Science. 1994;265:1826  31.
+
+optimal action performance both in the short-term and with 3. Packard MG, Knowlton BJ. Learning and memory functions of the Basal Ganglia. extended experience. While more work is needed to assess iMSN Annu Rev Neurosci. 2002;25:563  93.
+
+activity and GABA release in vivo following iMSN-D2R loss, the 4. Wilson CJ. Basal ganglia. In: Shepherd GM, editor. New York: Oxford University; <a name="_page8_x0.00_y147.87"></a>available data indicate that receptor loss will increase indirect 5. 2004.Yin HH,p. Know361  413.lton BJ. The role of the basal ganglia in habit formation. Nat Rev
+
+pathway output resulting in impaired action initiation perhaps Neurosci. 2006;7:464  76.
+
+<a name="_page8_x0.00_y165.87"></a>involving impaired ability to select actions. 6. Alexander GE, Crutcher MD. Functional architecture of basal ganglia circuits:
+
+We did not examine if iMSN-D2Rs in different striatal subregions neural substrates of parallel processing. Trends Neurosci. 1990;13:266  71.
+
+<a name="_page8_x0.00_y182.87"></a>have different roles. Knockdown of D2Rs in NAc mimicked the 7. Balleine BW, Delgado MR, Hikosaka O. The role of the dorsal striatum in reward open-  eld locomotion phenotype but not rotarod de  cits in the and decision-making. J Neurosci. 2007;27:8161  5.
+
+study by Lemos and coworkers [[49\],](#_page9_x0.00_y467.87) suggesting that regional 8. Balleine BW, Dickinson A. Goal-directed instrumental action: contingency and differences are important for performance of different actions. In incentive learning and their cortical substrates. Neuropharmacology. 1998;37: addition, NAc dopamine signaling has been shown to be required 407  19.
+
+<a name="_page8_x0.00_y227.87"></a>for effort exertion when behavioral task demands are high [ [80](#_page9_x0.00_y575.87)], 9. Lmilojet hivoaltmion,M,an Od Dpoehr efortrymaJnPc.e: Coa nn tria bs us to ioci na stiv oe fa tc hc eounstt r. iaTturemndstoColeganrniSncgi,.
+
+but may not be needed when demands are low [ [81](#_page9_x0.00_y602.87)  [83](#_page9_x0.00_y665.87)]. 2012;16:467  75.
+
+<a name="_page8_x0.00_y254.87"></a>Accumbens D2Rs may facilitate this willingness to work during 10. Schultz W. Multiple dopamine functions at different time courses. Annu Rev high cost responding [ [84](#_page9_x0.00_y700.87)]. While it is likely that the slowing and Neurosci. 2007;30:259  88.
+
+initiation de  cits seen in the iMSN-Drd2KO mice under higher task 11. Cohen MX, Frank MJ. Neurocomputational models of basal ganglia function in demand in our self-paced instrumental task involve the DS given learning, memory and choice. Behav Brain Res. 2009;199:141  56.
+
+<a name="_page8_x0.00_y290.87"></a>the role of this subregion in instrumental learning [5,[ 72](#_page8_x0.00_y147.87)[\], ](#_page9_x0.00_y351.87)we 12. Howe MW, Dombeck DA. Rapid signalling in distinct dopaminergic axons during cannot rule out NAc contributions.[ ](#_page9_x0.00_y351.87)locomotion and reward. Nature. 2016;535:505  10.
+
+<a name="_page8_x0.00_y308.87"></a>Our  ndings are consistent with a growing literature [ [85](#_page10_x0.00_y64.87)  [88](#_page10_x0.00_y136.87)] 13. Redgrave P, Rodriguez M, Smith Y, Rodriguez-Oroz MC, Lehericy S, Bergman H, indicating that one of the major roles of striatal dopamine is to[ ](#_page10_x0.00_y136.87)etParkial.nsonGoal-directed s disease. Natand RevhabitualNeurosci.control2010;11:76in the 0basal  72.ganglia: implications for
+
+<a name="_page8_x0.00_y335.87"></a>invigorate performance of self-initiated actions. This stimulation of 14. Mink JW. The Basal Ganglia and involuntary movements: impaired inhibition of effort can be adaptive when faster or more concerted effort is competing motor patterns. Arch Neurol. 2003;60:1365  8.
+
+<a name="_page8_x0.00_y353.87"></a>advantageous to minimize exposure (e.g., during foraging 15. Bello EP, Mateo Y, Gelman DM, Noain D, Shin JH, Low MJ, et al. Cocaine super- behavior) or is needed for successful task completion. Interest- sensitivity and enhanced motivation for reward in mice lacking dopamine D2 ingly, the iMSN-D2Rs appear to be an important molecular autoreceptors. Nat Neurosci. 2011;14:1033  8.
+
+<a name="_page8_x0.00_y380.87"></a>component for this action invigoration. However, the de  cits in 16. Salamone JD, Correa M, Farrar A, Mingote SM. Effort-related functions of nucleus action initiation observed with complete loss of striatal dopamine accumbens dopamine and associated forebrain circuits. Psychopharmacology.
+
+are more severe than those seen in these mice [ [89](#_page10_x0.00_y154.87),[90](#_page10_x0.00_y171.87)]. Thus, other 2007;191:461  82.
+
+<a name="_page8_x0.00_y407.87"></a>dopamine-activated processes are important for self-initiated 17. Bardgeeffort-basedtt ME,deciDepenbrocksion makingM, Downsin rats. N,BehaPointsv Neurosci.M, Green2009;123:2L. Dopamine42  51.modulates movement. Identifying these mechanisms and how they interact 18. De Corte BJ, Wagner LM, Matell MS, Narayanan NS. Striatal dopamine and the
+
+with the iMSN-D2Rs will be important for understanding the temporal control of behavior. Behav Brain Res. 2019;356:375  79.
+
+<a name="_page8_x0.00_y442.87"></a>severe akinesia in disorders such as in PD. 19. Jin X, Costa RM. Start/stop signals emerge in nigrostriatal circuits during
+
+sequence learning. Nature. 2010;466:457  62.
+
+<a name="_page8_x0.00_y460.87"></a>20. Bloxham CA, Mindel TA, Frith CD. Initiation and execution of predictable
+
+FUNDING AND DISCLOSURE and unpredictable movements in Parkinson s disease. Brain. 1984;107:371  84. This work was supported by Division of Intramural Clinical and 21. Dujardin K, Laurent B. Dysfunction of the human memory systems: role of the Biological Research of the National Institute on Alcohol Abuse and dopaminergic transmission. Curr Opin Neurol. 2003;16 Suppl 2:S11  6. <a name="_page8_x0.00_y496.87"></a>Alcoholism, ZIA AA000416 (DML), National Institute of Diabetes 22. Hallett M. Parkinson revisited: pathophysiology of motor signs. Adv Neurol. <a name="_page8_x0.00_y514.87"></a>and Digestive and Kidney Diseases, DK075096 (AVK), NARSAD, YI 23. 2003;91:19Martin JP. The28. basal ganglia and posture. J.B. Lippincott, Philadelphia; 1967.
+
+27461 (AVK), and in part by K99 AA027740 (SMA). The authors 24. Rubinstein TC, Giladi N, Hausdorff JM. The power of cueing to circumvent declare no competing interests. dopamine de  cits: a review of physical therapy treatment of gait disturbances in
+
+Parkinson s disease. Mov Disord. 2002;17:1148  60.
+
+<a name="_page8_x0.00_y550.87"></a>25. Thaut MH, McIntosh GC, Rice RR, Miller RA, Rathbun J, Brault JM. Rhythmic
+
+ACKNOWLEDGEMENTS auditory stimulation in gait training for Parkinson s disease patients. Mov Disord. We would like to thank former and present members of D.M.L. Laboratory for their 1996;11:193  200.
+
+<a name="_page8_x0.00_y577.87"></a>scienti  c and technical advicet, and Guoxiang Luo for mouse genotyping. 26. Jin X, Tecuapetla F, Costa RM. Basal ganglia subcircuits distinctively encode
+
+the parsing and concatenation of action sequences. Nat Neurosci. 2014; 17:423  30.
+
+AUTHOR CONTRIBUTIONS 27. JinNeuX,robiol.Costa2015;33:18RM. Shaping8  96.action sequences in basal ganglia circuits. Curr Opin SMA, AVK, and DML conceived the project. TJO performed T-maze experiment, 28. Martiros N, Burgess AA, Graybiel AM. Inversely active striatal projection neurons
+
+analyzed data, and wrote the associated sections. SMA performed and analyzed all and interneurons selectively delimit useful behavioral sequences. Curr Biol. 2018;
+
+the other experiments. GCL aided in the analysis of behavior and the experimental 28:560  73 e5.
+
+<a name="_page8_x0.00_y649.87"></a>design of Pavlovian experiment. SMA and DML wrote the manuscript with the input 29. Cui G, Jun SB, Jin X, Pham MD, Vogel SS, Lovinger DM, et al. Concurrent activation of AVK. of striatal direct and indirect pathways during action initiation. Nature. 2013;
+
+494:238  42.
+
+<a name="_page8_x0.00_y676.87"></a>30. Howard CD, Li H, Geddes CE, Jin X. Dynamic nigrostriatal dopamine biases action
+
+ADDITIONAL INFORMATION selection. Neuron. 2017;93:1436  50.e8.
+
+<a name="_page8_x0.00_y694.87"></a>Supplementary Information accompanies this paper at ( [https://doi.org/10.1038/](https://doi.org/10.1038/s41386-020-00799-1) 31. Samejima K, Ueda Y, Doya K, Kimura M. Representation of action-speci  c reward [s41386-020-00799-1](https://doi.org/10.1038/s41386-020-00799-1)). values in the striatum. Science. 2005;310:1337  40.
+
+32. Palmiter<a name="_page8_x0.00_y711.87"></a> RD. Dopamine signaling in the dorsal striatum is essential for motivated
+
+Publisher s note Springer Nature remains neutral with regard to jurisdictional claims behaviors: lessons from dopamine-de  cient mice. Ann N Y Acad Sci. 2008; in published maps and institutional af  liations. 1129:35  46.
+
+Neuropsychopharmacology (2020) 45:2087 2098 ![ref1]
+
+33. Surmeier<a name="_page9_x0.00_y64.87"></a> DJ, Graves SM, Shen W. Dopaminergic modulation of striatal networks
+
+    in health and Parkinson s disease. Curr Opin Neurobiol. 2014;29:109  17.
+
+34. Salamone<a name="_page9_x0.00_y82.87"></a> JD, Cousins MS, Bucher S. Anhedonia or anergia? Effects of haloperidol and nucleus accumbens dopamine depletion on instrumental response selection
+
+    in a T-maze cost/bene  t procedure. Behav Brain Res. 1994;65:221  9.
+
+35. Cousins<a name="_page9_x0.00_y109.87"></a> MS, Atherton A, Turner L, Salamone JD. Nucleus accumbens dopamine depletions alter relative response allocation in a T-maze cost/bene  t task. Behav Brain Res. 1996;74:189  97.
+35. Jiang<a name="_page9_x0.00_y136.87"></a> M, Spicher K, Boulay G, Wang Y, Birnbaumer L. Most central nervous system D2 dopamine receptors are coupled to their effectors by Go. Proc Natl Acad Sci USA. 2001;98:3577  82.
+35. Gurevich<a name="_page9_x0.00_y163.87"></a> EV, Gainetdinov RR, Gurevich VV. G protein-coupled receptor kinases as regulators of dopamine receptor functions. Pharm Res. 2016;111:1  16.
+35. Baik<a name="_page9_x0.00_y180.87"></a> JH, Picetti R, Saiardi A, Thiriet G, Dierich A, Depaulis A, et al. Parkinsonian-like <a name="_page9_x0.00_y189.87"></a>locomotor impairment in mice lacking dopamine D2 receptors. Nature. 1995; 377:424  8.
+35. Kelly<a name="_page9_x0.00_y207.87"></a> MA, Rubinstein M, Phillips TJ, Lessov CN, Burkhart-Kasch S, Zhang G, et al. Locomotor activity in D2 dopamine receptor-de  cient mice is determined by gene dosage, genetic background, and developmental adaptations. J Neurosci. <a name="_page9_x0.00_y234.87"></a>1998;18:3470  9.
+35. Denk<a name="_page9_x0.00_y243.87"></a> F, Walton ME, Jennings KA, Sharp T, Rushworth MF, Bannerman DM. Dif- ferential involvement of serotonin and dopamine systems in cost-bene  t deci- <a name="_page9_x0.00_y261.87"></a>sions about delay or effort. Psychopharmacology. 2005;179:587  96.
+35. Wise RA. Dopamine and reward: the anhedonia hypothesis 30 years on. Neurotox
+
+    Res. 2008;14:169  83.
+
+42. Nicola<a name="_page9_x0.00_y288.87"></a> SM. The  exible approach hypothesis: uni  cation of effort and cue- responding hypotheses for the role of nucleus accumbens dopamine in the activation of reward-seeking behavior. J Neurosci. 2010;30:16585  600.
+42. Collins<a name="_page9_x0.00_y315.87"></a> AG, Frank MJ. Opponent actor learning (OpAL): modeling interactive effects of striatal dopamine on reinforcement learning and choice incentive. <a name="_page9_x0.00_y333.87"></a>Psychol Rev. 2014;121:337  66.
+42. Floresco SB, St Onge JR, Ghods-Shari  S, Winstanley CA. Cortico-limbic-striatal <a name="_page9_x0.00_y351.87"></a>circuits subserving different forms of cost-bene  t decision making. Cogn Affect Behav Neurosci. 2008;8:375  89.
+42. Hamid<a name="_page9_x0.00_y369.87"></a> AA, Pettibone JR, Mabrouk OS, Hetrick VL, Schmidt R, Vander Weele CM, <a name="_page9_x0.00_y378.87"></a>et al. Mesolimbic dopamine signals the value of work. Nat Neurosci. 2016;19:117  26.
+42. Gerfen<a name="_page9_x0.00_y387.87"></a> CR, Engber TM, Mahan LC, Susel Z, Chase TN, Monsma FJ Jr, et al. D1 and D2 dopamine receptor-regulated gene expression of striatonigral and striato- <a name="_page9_x0.00_y405.87"></a>pallidal neurons. Science. 1990;250:1429  32.
+42. Centonze<a name="_page9_x0.00_y414.87"></a> D, Grande C, Usiello A, Gubellini P, Erbs E, Martin AB, et al. Receptor subtypes involved in the presynaptic and postsynaptic actions of dopamine on
+
+    <a name="_page9_x0.00_y432.87"></a>striatal interneurons. J Neurosci. 2003;23:6245  54.
+
+48. Bamford<a name="_page9_x0.00_y440.87"></a> NS, Zhang H, Schmitz Y, Wu NP, Cepeda C, Levine MS, et al. Hetero- synaptic dopamine neurotransmission selects sets of corticostriatal terminals. Neuron. 2004;42:653  63.
+48. Lemos<a name="_page9_x0.00_y467.87"></a> JC, Friend DM, Kaplan AR, Shin JH, Rubinstein M, Kravitz AV, et al. Enhanced GABA transmission drives bradykinesia following loss of dopamine d2 receptor signaling. Neuron. 2016;90:824  38.
+48. Mourra<a name="_page9_x0.00_y494.87"></a> D, Gnazzo F, Cobos S, Beeler JA. Striatal dopamine D2 receptors regulate cost sensitivity and behavioral thrift. Neuroscience. 2020;425:134  45.
+48. Schultz<a name="_page9_x0.00_y512.87"></a> W. Predictive reward signal of dopamine neurons. J Neurophysiol. 1998;80:1  27.
+48. Friend<a name="_page9_x0.00_y530.87"></a> DM, Devarakonda K, O Neal TJ, Skirzewski M, Papazoglou I, Kaplan AR, et al. Basal Ganglia dysfunction contributes to physical inactivity in obesity. Cell <a name="_page9_x0.00_y548.87"></a>Metab. 2017;25:312  21.
+48. Augustin<a name="_page9_x0.00_y557.87"></a> SM, Chancey JH, Lovinger DM. Dual dopaminergic regulation of corti- costriatal plasticity by cholinergic interneurons and indirect pathway medium
+
+    <a name="_page9_x0.00_y575.87"></a>spiny neurons. Cell Rep. 2018;24:2883  93.
+
+54. Guariglia<a name="_page9_x0.00_y584.87"></a> SR, Chadman KK. Water T-maze: a useful assay for determination of repetitive behaviors in mice. J Neurosci Methods. 2013;220:24  9.
+54. Reyes<a name="_page9_x0.00_y602.87"></a> S, Cottam V, Kirik D, Double KL, Halliday GM. Variability in neuronal expression of dopamine receptors and transporters in the substantia nigra. Mov Disord. 2013;28:1351  9.
+54. LeSauter<a name="_page9_x0.00_y629.87"></a> J, Balsam PD, Simpson EH, Silver R. Overexpression of striatal D2 receptors reduces motivation thereby decreasing food anticipatory activity. Eur J Neurosci. 2020;51:71  81.
+54. Filla<a name="_page9_x0.00_y656.87"></a> I, Bailey MR, Schipani E, Winiger V, Mezias C, Balsam PD, et al. Striatal dopamine <a name="_page9_x0.00_y665.87"></a>D2 receptors regulate effort but not value-based decision making and alter the dopaminergic encoding of cost. Neuropsychopharmacology. 2018;43:2180  89.
+54. Kei<a name="_page9_x0.00_y683.87"></a>  in R, Pribut HJ, Shah NB, Janak PH. Ventral tegmental dopamine neurons participate in reward identity predictions. Curr Biol. 2019;29:93  103.e3.
+54. Pullman<a name="_page9_x0.00_y700.87"></a> SL, Watts RL, Juncos JL, Chase TN, Sanes JN. Dopaminergic effects on simple and choice reaction time performance in Parkinson s disease. Neurology. 1988;38:249  54.
+
+![ref2]
+
+60. Brown VJ, Schwarz U, Bowman EM, Fuhr P, Robinson DL, Hallett M. Dopamine dependent reaction time de  cits in patients with Parkinson s disease are task speci  c. Neuropsychologia. 1993;31:459  69.
+60. van Hilten JJ, van Eerd AA, Wagemans EA, Middelkoop HA, Roos RA. Bradykinesia and hypokinesia in Parkinson s disease: what s in a name? J Neural Transm. 1998;105:229  37.
+60. Rafal RD, Friedman JH, Lannon MC. Preparation of manual movements in hemiparkinsonism. J Neurol Neurosurg Psychiatry. 1989;52:399  402.
+60. Olsson M, Nikkhah G, Bentlage C, Bjorklund A. Forelimb akinesia in the rat Par- kinson model: differential effects of dopamine agonists and nigral transplants as assessed by a new stepping test. J Neurosci. 1995;15:3863  75.
+60. Jordan N, Sagar HJ, Cooper JA. A component analysis of the generation and release of isometric force in Parkinson s disease. J Neurol Neurosurg Psychiatry. 1992;55:572  6.
+60. Kravitz AV, Kreitzer AC. Striatal mechanisms underlying movement, reinforce- ment, and punishment. Physiology. 2012;27:167  77.
+60. Tai LH, Lee AM, Benavidez N, Bonci A, Wilbrecht L. Transient stimulation of distinct subpopulations of striatal neurons mimics changes in action value. Nat Neurosci. 2012;15:1281  9.
+60. Shin JH, Kim D, Jung MW. Differential coding of reward and movement infor- mation in the dorsomedial striatal direct and indirect pathways. Nat Commun. 2018;9:404.
+60. Sun F, Zeng J, Jing M, Zhou J, Feng J, Owen SF, et al. A genetically encoded
+
+    `  `uorescent sensor enables rapid and speci  c detection of dopamine in  ies,  sh, and mice. Cell. 2018;174:481  96.e19.
+
+69. Saunders BT, Richard JM, Margolis EB, Janak PH. Dopamine neurons create Pavlovian conditioned stimuli with circuit-de  ned motivational properties. Nat Neurosci. 2018;21:1072  83.
+69. Salamone JD, Correa M. The mysterious motivational functions of mesolimbic dopamine. Neuron. 2012;76:470  85.
+69. Day JJ, Carelli RM. The nucleus accumbens and Pavlovian reward learning. Neuroscientist. 2007;13:148  59.
+69. O Doherty J, Dayan P, Schultz J, Deichmann R, Friston K, Dolan RJ. Dissociable roles of ventral and dorsal striatum in instrumental conditioning. Science. 2004;304:452  4.
+69. Iino Y, Sawada T, Yamaguchi K, Tajiri M, Ishii S, Kasai H, et al. Dopamine D2 receptors in discrimination learning and spine enlargement. Nature. 2020; 579:555  60.
+69. Augustin SM, Lovinger DM. Functional relevance of endocannabinoid-dependent synaptic plasticity in the central nervous system. ACS Chem Neurosci. 2018;9: 2146  61.
+69. Bouabid S, Zhou FM. Cyclic AMP-producing chemogenetic activation of indirect pathway striatal projection neurons and the downstream effects on the globus pallidus and subthalamic nucleus in freely moving mice. J Neurochem. 2018; 145:436  48.
+69. Lerner TN, Kreitzer AC. RGS4 is required for dopaminergic control of striatal LTD and susceptibility to parkinsonian motor de  cits. Neuron. 2012; 73:347  59.
+69. Wang Z, Kai L, Day M, Ronesi J, Yin HH, Ding J, et al. Dopaminergic control of corticostriatal long-term synaptic depression in medium spiny neurons is medi-
+
+    ated by cholinergic interneurons. Neuron. 2006;50:443  52.
+
+78. Yin HH, Lovinger DM. Frequency-speci  c and D2 receptor-mediated inhibition of glutamate release by retrograde endocannabinoid signaling. Proc Natl Acad Sci USA. 2006;103:8251  6.
+78. Augustin SM, Beeler JA, McGehee DS, Zhuang X. Cyclic AMP and afferent activity govern bidirectional synaptic plasticity in striatopallidal neurons. J Neurosci. 2014;34:6692  9.
+78. Salamone JD, Pardo M, Yohn SE, Lopez-Cruz L, San Miguel N, Correa M. Meso- limbic dopamine and the regulation of motivated behavior. In: Simpson E, Balsam
+
+    P, editors. Cham: Springe; 2015.
+
+81. Salamone JD, Wisniecki A, Carlson BB, Correa M. Nucleus accumbens dopamine depletions make animals highly sensitive to high  xed ratio require- ments but do not impair primary food reinforcement. Neuroscience. 2001; 105:863  70.
+81. Aberman JE, Ward SJ, Salamone JD. Effects of dopamine antagonists and accum- bens dopamine depletions on time-constrained progressive-ratio performance.
+
+    Pharm Biochem Behav. 1998;61:341  8.
+
+83. Ishiwari K, Weber SM, Mingote S,Correa M, Salamone JD. Accumbens dopamine and the regulation of effort in food-seeking behavior: modulation of
+
+    work output by different ratio or force requirements. Behav Brain Res. 2004; 151:83  91.
+
+84. Gallo EF, Meszaros J, Sherman JD, Chohan MO, Teboul E, Choi CS, et al. Accumbens dopamine D2 receptors increase motivation by decreasing inhibitory transmission to the ventral pallidum. Nat Commun. 2018;9:1086.
+
+Neuropsychopharmacology (2020) 45:2087 2097
+
+
+Dopamine D2 receptor signaling on iMSNs is required for initiation and... SM Augustin et al.
+
+2098![ref3]
+
+85. Wassum<a name="_page10_x0.00_y64.87"></a> KM, Ostlund SB, Balleine BW, Maidment NT. Differential dependence of Pavlovian incentive motivation and instrumental incentive learning processes on dopamine signaling. Learn Mem. 2011;18:475  83.
+85. Smith KS, Berridge KC, Aldridge JW. Disentangling pleasure from incentive sal- ience and learning signals in brain reward circuitry. Proc Natl Acad Sci USA. 2011;108:E255  64.
+85. Robbins TW, Everitt BJ. Neurobehavioural mechanisms of reward and motivation. Curr Opin Neurobiol. 1996;6:228  36.
+85. Berridge<a name="_page10_x0.00_y136.87"></a> KC. From prediction error to incentive salience: mesolimbic computation of reward motivation. Eur J Neurosci. 2012;35:1124  43.
+85. Sakai<a name="_page10_x0.00_y154.87"></a> K, Gash DM. Effect of bilateral 6-OHDA lesions of the substantia nigra on locomotor activity in the rat. Brain Res. 1994;633:144  50.
+85. Duty<a name="_page10_x0.00_y171.87"></a> S, Jenner P. Animal models of Parkinson s disease: a source of novel treatments and clues to the cause of the disease. Br J Pharmacol. 2011; 164:1357  91.
+
+Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License,
+
+which permits any non-commercial use, sharing, adaptation, distribution and reproduction![](ncllifch.011.png) in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicateifchangesweremade.Ifyouremix,transform,orbuilduponthisarticleorapart thereof, you must distribute your contributions under the same license as the original. The images or other third party material in this article are included in the article s Creative Commons license,unlessindicatedotherwisein acredit lineto the material. If materialisnotincludedinthearticle sCreativeCommonslicenseandyourintendeduse is not permittedby statutoryregulation or exceeds the permitted use, you willneed to obtainpermissiondirectlyfromthecopyrightholder.Toviewacopyofthislicense,visit [http://creativecommons.org/licenses/by-nc-sa/4.0/.](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+This is a U.S. government work and not under copyright protection in the U.S.; foreign copyright protection may apply 2020
+Neuropsychopharmacology (2020) 45:2087 2098 ![ref1]
+
+[^1]: Laboratory for Integrative Neuroscience, National Institute on Alcohol Abuse and Alcoholism, National Institutes of Health, Rockville, MD 20852, USA;2Department of Biostatistics, Harvard TH Chan School of Public Health, Boston, MA 02115, USA;3National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health, Bethesda, MD 20892, USA;4Graduate Program in Neuroscience and Center for Neurobiology of Addiction, Pain, and Emotion, University of Washington, Seattle, Washington 98195, USA and 5Departments of Psychiatry, Anesthesiology, and Neuroscience, Washington University School of Medicine, St. Louis, Missouri 63110, USA
+
+    Correspondence: David M. Lovinger (<lovindav@mail.nih.gov>)
+
+    Received: 7 May 2020 Revised: 30 July 2020 Accepted: 5 August 2020
+
+    Published online: 18 August 2020
+
+    This is a U.S. government work and not under copyright protection in the U.S.; foreign copyright protection may apply 2020 ![ref1]
+[ref1]: ncllifch.003.png
+[ref2]: ncllifch.005.png
+[ref3]: ncllifch.006.png

@@ -1,0 +1,441 @@
+﻿Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+![](2iinao0l.001.png)![](2iinao0l.002.png)![](2iinao0l.003.png) | TYPEPUBLISHEDCase 01ReportNovember 2023
+
+DOI [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics)  [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+![](2iinao0l.004.png)
+
+![](2iinao0l.005.png)
+
+EDITED BY
+
+Lovro Lamot,
+
+University of Zagreb, Croatia
+
+REVIEWED BY
+
+Ghazal Zahed,
+
+Shahid Beheshti University, Iran
+
+Ivana Trutin,
+
+Clinical hospital centre Sestre milosrdnice, Croatia
+
+\*CORRESPONDENCE
+
+Satoshi Kasahara
+
+![](2iinao0l.006.png)namahagenator@gmail.com
+
+RECEIVED 27 August 2023 ACCEPTED 17 October 2023 PUBLISHED 01 November 2023
+
+CITATION
+
+Kasahara S, Kanda S, Takahashi M, Fujioka M, Morita T, Matsudaira K, Sato N, Hattori M, Momose T, Niwa S-I and Uchida K (2023) Case Report: Guanfacine and methylphenidate improved chronic lower back pain in autosomal dominant polycystic kidney disease with comorbid attention de  cit hyperactivity disorder and autism spectrum disorder.
+
+Front. Pediatr. 11:1283823.
+
+doi: [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+COPYRIGHT
+
+' 2023 Kasahara, Kanda, Takahashi, Fujioka, Morita, Matsudaira, Sato, Hattori, Momose, Niwa and Uchida. This is an open-access article distributed under the terms of the [Creative Commons Attribution License (CC BY). The](http://creativecommons.org/licenses/by/4.0/) use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.
+
+[Case Report: Guanfacine and methylphenidate improved chronic lower back pain in autosomal dominant polycystic kidney disease with comorbid attention de  cit hyperactivity disorder and autism spectrum disorder](https://www.frontiersin.org/articles/10.3389/fped.2023.1283823/full)
+
+Satoshi Kasahara1,2\*, Shoichiro Kanda3,4, Miwako Takahashi5, Mao Fujioka6, Taito Morita1, Ko Matsudaira2, Naoko Sato7, Motoshi Hattori4, Toshimitsu Momose8, Shin-Ichi Niwa9
+
+and Kanji Uchida1
+
+1Department of Anesthesiology and Pain Relief Center, The University of Tokyo Hospital, Tokyo, Japan, 2Department of Pain Medicine, Fukushima Medical University School of Medicine, Fukushima, Japan, 3DepartmentofPediatrics,GraduateSchoolofMedicine,TheUniversityofTokyo,Tokyo,Japan, 4Departmentof Pediatric Nephrology, Tokyo Women s Medical University, Tokyo, Japan, 5Institute for Quantum Medical Science, National Institutes for Quantum Science and Technology, Chiba, Japan, 6Department of Neuropsychiatry,TheUniversityofTokyoHospital,Tokyo,Japan, 7NursingDepartment,TheUniversityofTokyo Hospital, Tokyo, Japan, 8Institute of Engineering Innovation, School of Engineering, The University of Tokyo, Tokyo,Japan, 9DepartmentofPsychiatry,AizuMedicalCenter,FukushimaMedicalUniversity,Fukushima,Japan
+
+Autosomal dominant polycystic kidney disease (ADPKD) is an inherited renal disease characterized by the bilateral development of multiple cysts in the kidneys. Pain management is a clinically important issue, especially because approximately 60% of patients with ADPKD experience chronic pain related to hemorrhage from renal cysts, which signi  cantly reduces their daily life. The cystic  brosis transmembrane conductance regulator, the molecule responsible for cyst formation in ADPKD, is also the cause of cystic  brosis. Since attention de  cit hyperactivity disorder (ADHD) is known to occur frequently in conjunction with cystic  brosis, ADPKD may be associatedwith ADHD. However,toour knowledge, nostudy hasinvestigated1)ADHD or autism spectrum disorder (ASD) as comorbidities with ADPKD, 2) the effects of ADHDmedicationsonchronicpaininADPKD,or3)cerebralblood  owcorresponding to guanfacine (GF) or methylphenidate (MP) treatment for chronic pain. We report the case of a 15-year-old girl with ADPKD, who had chronic back pain associated with ADPKD and had to withdraw from high school because the pain interfered with her daily life. Although she took antihypertensive medicationsto prevent bleeding, they did not provide adequate blood pressure control. The patient was referred to a child psychiatrist and diagnosed with ASD; however, thepaindid not improve. Subsequently, she was referred to our pain center. The diagnosis of ADHD was con  rmed and treatment with ADHD medications was initiated. Monotherapy with MP, atomoxetine, and GF resulted in hypertension and hypotension as side effects; however, a combination of MP 18 mg and GF 4 mg provided pain relief and moderate blood pressure control, and the patient was able to go on to college. During the course of treatment, there was an improvement in the distribution of cerebral blood  ow in the
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics)  [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+Abbreviations![](2iinao0l.007.png)
+
+ADPKD, autosomal dominant polycystic kidney disease; ATX, atomoxetine; CFTR, cystic  brosis transmembrane conductance regulator; GF, guanfacine; MP, methylphenidate.
+
+prefrontalandinsularcortices.Con  rmationofanADHDdiagnosiscomorbidwithASD enabled the use of ADHD medications. The combination of MP and GF improved chronic back pain and high blood pressure due to ADPKD and cerebral blood  ow. ScreeningforADHDisimportantinthetreatmentofADPKD.
+
+KEYWORDS
+
+autosomal dominant polycystic kidney disease, lower back pain, cystic  brosis transmembrane conductance regulator, attention de  cit hyperactivity disorder, autism spectrum disorder, guanfacine, methylphenidate, cerebral blood  ow
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics)  [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+1. Introduction
+
+Autosomal dominant polycystic kidney disease (ADPKD), the most common inherited renal disease mainly affecting adults, is characterized by the bilateral development and progressive enlargement of multiple cysts in the kidneys leading to a gradual deterioration of renal function requiring renal dialysis. The estimated prevalence rate is 4.76/10,000 individuals [(1](#_page7_x42.00_y191.89), [2](#_page7_x42.00_y219.89)). ADPKD is a systemic disease complicated by hypertension, liver cysts, cerebral aneurysms, cystic hemorrhages and infections, and urinary tract stones. Approximately 60% patients with ADPKD experience chronic pain triggered by renal cyst enlargement, bleeding, or infection, which is often dif  cult to manage and greatly impairs quality of life (QoL) [(3](#_page7_x42.00_y263.89)). Since up to 30% of patients with ADPKD with chronic pain may require nephrectomy or perhaps liver transplantation, and inadequate pain management might lead to earlier requirement for kidney transplantation or dialysis, pain management is a critical aspect of ADPKD treatment ([3](#_page7_x42.00_y263.89)).
+
+The mechanism of cyst formation in ADPKD is thought to result from the interaction between abnormal proliferation and apoptosis of tubular epithelial cells caused by an increase in intracellular calcium concentration caused by mutations in the PKD1 or PKD2 genes and increased levels of cystic  brosis transmembrane conductance regulator (CFTR), a transmembrane Cl− channel molecule that promotes the movement and storage of water into the cysts ([1](#_page7_x42.00_y191.89)).
+
+The CFTR is also the causative agent of cystic  brosis (CF), an autosomal recessive hereditary disease characterized by the obstruction of exocrine glands throughout the body by viscous secretions and the formation of cysts in the pancreas and other organs ([4](#_page7_x42.00_y299.89)). Recent studies have shown that attention de  cit hyperactivity disorder (ADHD) is frequently comorbid with CF ([5](#_page7_x42.00_y319.89)  [7](#_page7_x42.00_y383.89)), with severity of CF symptoms being correlated with the degree of ADHD symptoms ([5](#_page7_x42.00_y319.89), [8](#_page7_x42.00_y411.89), [9](#_page7_x42.00_y447.89)), and mutations in the CFTR are reportedly associated with ADHD symptoms [(8](#_page7_x42.00_y411.89)). Studies have also reported that CF and ADHD are caused by ubiquitination-mediated inactivation of the CFTR and dopamine receptor molecules on the cell membrane, respectively [(10](#_page7_x42.00_y483.89), [11](#_page7_x42.00_y503.89)), with some similarities in their molecular pathogenesis. Hence, ADPKD, in which CFTR dysfunction is responsible for the pathogenesis, may also be associated with ADHD.
+
+However, to the best of our knowledge, no study has reported improvement of chronic pain in ADPKD by ADHD drugs like guanfacine (GF) or methylphenidate (MP), in patients with
+
+ADHD or autism spectrum disorder (ASD) being comorbid with ADPKD, together with evaluation of cerebral blood  ow corresponding to the course of GF or MP therapy. In this study, we report a case in which GF and MP improved chronic pain associated with ADPKD, ADHD, and ASD, in addition to improving cerebral blood  ow.
+
+2. Case description
+
+The patient was a 15-year-old girl (height: 151.7 cm; weight: 42.9 kg; body mass index: 18.6 kg/m2). The patient s paternal sister was getting ready to start dialysis, her elder brother and younger brother all had ADPKD, and her paternal cousin, older brother, and younger brother all had ASD. The patient s father was also on dialysis. [(Figure 1](#_page2_x42.00_y415.89)). Her medical history included childhood-onset  uency disorder and febrile seizures at 5 years of age. She had seizures when she felt exhausted in her second and third grades (2009 and 2010, respectively), and electroencephalography indicated epileptiform discharges that were not treated.
+
+In 2015, the patient underwent computed tomography (CT) at a local clinic on complaining back pain, and was diagnosed with ADPKD and referred to the Department of Nephrology and Pediatrics at Tokyo Women s Medical University Hospital. The pain was persistent and occurred predominantly bilaterally on her back, being exacerbated by exercise. She had dif  culty sitting for long periods, which interfered with activities of her daily life. Imaging revealed multiple cysts and microbleeding, but no renal enlargement. Blood and urine examination revealed: white blood cells, 4,850/ l; hemoglobin, 14.2 g/dl; platelets, 160,000/ l; C- reactive protein, 0.02 mg/dl; blood urea nitrogen, 11.8 mg/dl; creatinine, 0.58 mg/dl; Na, 140 mEq/l; K, 3.9 mEq/l; Cl, 105 mEq/ l; speci  c gravity, 1.013; and pH, 5.5; protein, occult blood, and sugar were absent, as were other abnormal  ndings. Genetic analysis revealed a mutation in PKD1 (c.11270-3C>G). Blood pressure measured at admission was 123/85 and 142/76 mmHg in the morning and afternoon, respectively. The three most common causes of back pain in ADPKD attributed to the kidneys are hemorrhage, infection, and rapid renal enlargement ([12](#_page7_x42.00_y531.89)). In this patient, hemorrhage was considered the most likely cause of low back pain, as CT showed hemorrhage in the kidney, tapping pain at the costal vertebral angle, and no evidence of infection or rapid renal enlargement. Considering that cystic hemorrhage associated with hypertension was the cause of pain,
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics) 3 [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+![](2iinao0l.008.jpeg)
+
+FIGURE 1![](2iinao0l.009.png)
+
+Abdominal computed tomography (CT) images and family tree. (A) Simple CT image of the abdomen: Intracystic hemorrhage in the right kidney. (B) Enlarged view of the square in (A) Arrows indicate intracystic hemorrhage. (C) Contrast-enhanced CT image of the abdomen. Numerous cysts of various sizes are present in both kidneys. (D) Family tree, with symbols of autosomal dominant polycystic kidney disease-affected individuals painted in black. ADHD, attention de  cit hyperactivity disorder; ASD, autism spectrum disorder; Epi, epilepsy.
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics)  [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+candesartan 2 mg/day was prescribed, and conservative treatment with analgesics was initiated. Subsequently, her blood pressure improved slightly to 118/80 mmHg even in the afternoon. However, her symptoms became chronic with repeated improvements and exacerbations, and the doses of analgesics, including acetaminophen 1,800 mg/day, tramadol 75 mg/day, and loxoprofen 60 mg/day, were escalated.
+
+She was bedridden for 2  3 weeks after the onset of pain and required intravenous therapy because she could not eat or drink, and often had to be hospitalized. The patient was academically excellent, securing  rst position in her grade in secondary school; however, due to her ADPKD symptoms, she was unable to study or participate in school activities and had to discontinue her schooling.
+
+Subsequently, she was referred to a child psychiatrist because of increasing pain, even in the absence of bleeding, whose thorough examination led to suspicion of psychiatric problems. She was diagnosed with ASD but was told that nothing could be done for her pain, and no speci  c treatment was suggested. Her pain continued to worsen and was dif  cult to treat. In 2016, she was referred to a psychiatrist at the University of Tokyo Hospital Pain Center.
+
+This study was conducted in accordance with the Declaration of Helsinki and approved by the Research Ethics Committee of Tokyo University Hospital (approval no. 3678). Written informed consent was obtained from the patient and her parents for the publication of any potentially identi  able data included in this article.
+
+3. Diagnostic<a name="_page2_x42.00_y415.89"></a> assessment
+1. Initial assessments
+
+On September 8, 2016, the patient visited the outpatient psychiatric clinic at a pain center, and continued visiting once every month,  lled out the below-listed questionnaires at each visit, receiving feedback from the psychiatrist regarding the outcomes. Subjective pain intensity was assessed using the numerical rating scale (NRS) [(13](#_page7_x42.00_y559.89)). A decrease of≥2 in the NRS was considered either substantial or optimal and designated as the minimum clinically important difference (MCID) ([14](#_page7_x42.00_y587.89)). Health-related aspects of the QoL were evaluated using the EuroQoL-5 Dimension ([15](#_page7_x42.00_y615.89)); a score of 0 indicates death and 1.0 indicates perfect health, with an MCID of 0.08 [(16](#_page7_x42.00_y643.89)). Anxiety and depressive symptoms were assessed using the Hospital Anxiety and Depression Scale-Anxiety/Depression (HADS-A/D) [(17](#_page7_x42.00_y679.89)); a score of ≥11 was considered as a clinical anxiety/depression [(18](#_page7_x42.00_y700.89)), with an MCID of 1.5 [(19](#_page7_x42.00_y729.89)). Pain-related catastrophizing thoughts were assessed using the Pain Catastrophizing Scale (PCS) [(20](#_page7_x42.00_y766.89)), with a score ≥30 representing above or equal to the 75th percentile in the distribution of scores in patients with chronic pain, with an MCID of 6.48 [(16](#_page7_x42.00_y643.89)).
+
+The patient s average NRS score for back pain at the  rst visit was 4/10, with EuroQoL-5 Dimension, HADS-A, HADS- D, and PCS scores of 0.725, 3/21, 2/21, and 16/52, respectively ([Figure 2](#_page3_x42.00_y403.89)).
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics) 4 [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+![](2iinao0l.010.jpeg)
+
+FIGURE 2![](2iinao0l.011.png)
+
+Course of treatment and objective/subjective parameters. (A) Average pain numerical rating score (NRS). (B) EuroQoL-5 Dimension. (C) Hospital Anxiety and Depression Scale. (D) Pain Catastrophizing Scale and blood pressure and heart rate. ADPKD, autosomal dominant polycystic kidney disease; ATX, atomoxetine; D, day; EQ-5D, euro QoL 5 Dimension; GF, guanfacine; HADS-A/D, Hospital Anxiety and Depression Scale-Anxiety/Depression; MP, methylphenidate; NRS, numerical rating scale; PCS, Pain Catastrophizing Scale; SPECT, single-photon emission computed tomography.
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics)  [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+<a name="_page3_x42.00_y403.89"></a>Experienced psychiatrist SK made a clinical differential diagnosis of psychiatric disorders according to the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM- 5) ([21](#_page7_x297.00_y191.89)) criteria. The patient did not experience major depressive episodes with melancholy-type features and was diagnosed with somatic symptom disorder (pain was the primary symptom). Duringthe  rstvisit,thepatiententeredtheexaminationroomand, withoutgreetingherphysician,abruptlypickedupapainquestionnaire from the desk and started responding to it. The patient turned on the swivel chair on which she sat, shook her legs, and often interrupted SK. She had already been diagnosed with ASD, but SK suspected that she may have comorbid ADHD. Thus, an ADHD symptom assessment was conducted from day 1  82, which con  rmed the diagnosis. ADHD symptoms were assessed using the Conners 3-self- report and -parent assessment ([22)](#_page7_x297.00_y219.89), completed by the patient and her mother, respectively [(Figure 3](#_page4_x42.00_y377.89)). According to the results, her subscale scores exceeded 65 points and her ADHD symptoms were at the clinical psychiatric level [(Figure 3](#_page4_x42.00_y377.89)). She was diagnosed with combined-type ADHD and satis  ed 9/9 DSM-5 ADHD diagnostic criteria for inattention and 6/9 criteria for hyperactivity-impulsivity.
+
+2. Therapeutic interventions and outcomes
+
+   On day 96, single-photon emission computed tomography (SPECT) was performed before treatment initiation. Mild hypoperfusion of the frontal lobe and relative hyperperfusion of
+
+   the insular cortex were observed [(Figure 4](#_page5_x42.00_y503.89)). After initiating MP at 18 mg/day, the patient stated, I began to have periods of zero pain. Various miscellaneous thoughts ceased to arise, and my thoughts became as quiet as the surface of a lake, which I had never experienced before.  She was able to sit up for the renal pediatrician s examination, whereas earlier, she always lay in bed due to back pain. The pediatrician was also surprised, saying, Her eye focus and facial expressions are completely different. However, MP was replaced with atomoxetine (ATX) 50 mg/day on day 187 due to side-effects, viz. headache, constipation, dry mouth, hypertension, and tachycardia. Thereafter, her face became much more animated. As the blood pressure increased to about 140/ 100 mmHg with MP or ATX, candesartan dose was increased from 2 to 4 mg/day on day 208, which resulted in improvement of the blood pressure to about 118/84 mmHg at outpatient visit.
+
+   A second SPECT was performed on day 292. The patient informed that she had been administered candesartan by a pediatrician, but still had high blood pressure and pulse rate and tired easily. Therefore, considering the possible side-effects of ATX such as hypertension and tachycardia, ATX 50 mg/day was changed to GF 3 mg/day. The remission of pain was maintained, and she was able to pass her high school equivalency examination. However, switching to GF resulted in the side-effect of hypotension and the dose of candesartan was reduced from 4 mg/ day to 2 mg/day on day 362. The mother, who listened to the patient playing the piano in the living room every day while she cooked, stated that she was surprised to hear each note stand out, and the music she heard every day was completely different. The
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics) 5 [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+![](2iinao0l.012.jpeg)
+
+FIGURE 3![](2iinao0l.013.png)
+
+Changes in conners 3 scores during the Course of treatment. ( A) Conners 3-Self Report ( B) Conners 3-Parent. ADHD, Attention-De  cit/Hyperactivity Disorder; GI, Global Index.
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics)  [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+acetaminophen dose was reduced to 600 mg/day and tramadol 75 mg/day was discontinued. By day 684, the pain NRS, EuroQoL- 5 Dimension, HADS, and PCS scores improved and remitted beyond the MCID, and the Conners 3 scores were normalized, except for the Peer Relations score on the Conners 3-Parent.
+
+Subsequently, because monotherapy with GF 3 mg/day lowered blood pressure and caused sleepiness and lethargy during the day, MP 18 mg/day was added again on day 1,076, which also increased herbloodpressure,concentration,andEnglishcomprehensionscores.
+
+On day 1,139, the patient experienced a tonic clonic seizure during dinner. She visited our psychiatric epilepsy outpatient clinic, was diagnosed with focal epilepsy, and was administered lamotrigine 250 mg/day. Stress from taking English tests was thought to have triggered the seizures. After the epileptic seizure, pain, anxiety/depression, and poor concentration worsened, and she was unable to study for approximately two months.
+
+Thereafter, the dosage of MP and GF were adjusted according to blood pressure  uctuations, and  nally, the condition was stabilized at 18 mg/day MP, 4 mg/day GF, and 250 mg/day lamotrigine. Following completion of medication adjustment, a third SPECT was performed on day 1,503. All assessment scale scores were normalized.
+
+On day 1,632, the day before the college entrance examination, she started experiencing headaches and yawning-like signs of epilepsy, which made her feel ill and increased her pain, anxiety, and depression. However, she did not have seizures and took all the entrance examinations. She was accepted by the philosophy department of her university. She expressed hope for the future, saying that she would like to obtain a teaching certi  cate and work to provide academic support to children with long-term illness, akin to herself.
+
+4. Discussion
+
+<a name="_page4_x42.00_y377.89"></a>This case demonstrated three distinctive  ndings: (1) ADPKD can coexist with ADHD and ASD, (2) GF and MP can improve chronic pain in ADPKD, and (3) cerebral blood  ow can improve during the treatment course.
+
+To the best of our knowledge, this is the  rst report of ADPKD co-existing with ADHD and ASD. Both, the patient and her siblings were diagnosed with ASD by a child psychiatrist; however, ADHD was overlooked. Although ADHD is present in 40%  85% of children with ASD [(23](#_page7_x297.00_y239.89), [24](#_page7_x297.00_y267.89)), clinicians miss more than half of ADHD cases with comorbid ASD [(23](#_page7_x297.00_y239.89)). However, if ADHD occurs in a patient with ASD, medications for ADHD are available. Consistent with the  ndings in this case, studies have reported that ADHD medications can signi  cantly improve chronic pain ([25](#_page7_x297.00_y303.89)  [31](#_page7_x297.00_y511.89)). It has also been reported that ADHD is more likely to be associated with chronic pain [(32](#_page7_x297.00_y539.89)  [34](#_page7_x297.00_y595.89)). Therefore, when treating pain associated with ADPKD, screening and treatment for ADHD and ASD should be considered.
+
+The ADHD medications, GFand MP, improved ADPKD-induced pain. Monotherapy with MP or ATX was effective for both ADHD symptoms and pain, but caused side-effects. Monotherapy with MP or ATX was inappropriate for treating this patient because elevated blood pressure is an exacerbating factor in ADPKD symptoms. GF did not increase blood pressure in this patient and was considered appropriate for the management of ADPKD. However, when administered alone, GF causes side-effects, such as hypotension, fatigue, and drowsiness; therefore, MP 18  36 mg/day was administered in combination with GF, and blood pressure was maintained within the recommended range (<110/75 mmHg) ([35](#_page7_x297.00_y623.89)). Thus, it seems necessary to adjust the
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics) 6 [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+![](2iinao0l.014.jpeg)
+
+FIGURE 4![](2iinao0l.015.png)
+
+Changes in cerebral blood  ow during the course of treatment. ( A) Brain perfusion single-photon emission computed tomography images obtained on day 96 beforeinitiatingADHDmedications(B)Pain-freestatusonday292underadministrationofatomoxetine(50 mg/day).(C)Apersistentpain-freestatusonday1,503 is achieved with a combination of methylphenidate (18 mg/day) and guanfacine (4 mg/day). The three axial images from left to right indicate the inferior frontal, basalganglia,andfrontoparietallevels.Thesquaredareaontheaxialimagesofthebasalganglialevelin(A)and(C)areexpandedin(D)and(E),respectively,toshow a magni  ed view of the insular cortex area. The voxel values are normalized by the average counts-per-voxel with the cerebellum being 50; the color bar represents from 5 to 65. Mild hypoperfusion in the bilateral prefrontal cortices in (A) are slightly increased in (B) and returned to a similar level as (A) in (C) (white dashed curves). The insular cortex is identi  ed in (D) (arrows), but not in ( E), suggesting that the relative hyperperfusion in ( D) is reduced in ( E) The mean normalized voxel values for each image from (A) to (C) are as follows: 48.4, 50.1, and 48.5 in the prefrontal region and 54.3, 53.6, and 52.4 in the insular cortex, respectively. 99m Tc- ethyl cysteinate dimer (ECD; Fuji  lm RI Pharma, Tokyo, Japan) at a dose of 740 MBq is administered to the patient resting in a supine position in a quiet room with her eyes closed. Approximately 10 min after injection, SPECT is performed for 30 min with a triple-head gamma camera (GCA-9300R; Canon Medical Systems Corp, Tochigi, Japan). Voxel value normalization and calculation are performed using PMOD version 3.7 (PMOD Technologies Ltd., Zurich, Switzerland). SPECT: single-photon emission computed tomography; ADHD, attention de  cit hyperactivity disorder.
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics) 7 [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al. [10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+<a name="_page5_x42.00_y503.89"></a>combination of GF, MP, and ATX when administering ADHD medications to patients with ADPKD. Previous studies on GF and MP combination therapy indicated signi  cantly improved ADHD symptoms with MP and GF than with MP alone, and most adverse events were anticipated with mild to moderate severity [(36](#_page7_x297.00_y659.89), [37](#_page7_x297.00_y695.89)). In the present case, GF and MP were administered in combination; however, noseriousadverseeventswereobserved.
+
+Inthiscase,hyperperfusionoftheinsularcortexonpretreatment cerebral blood  ow-SPECT was reduced all through the persistent pain-free state during ADHD medication therapy. Brain imaging studies using positron emission tomography (PET) have shown hyperperfusion of the insular cortex during pain stimulation ([38](#_page7_x297.00_y731.89)). The insular cortex is a part of the pain matrix ([39](#_page7_x297.00_y758.89)) and is considered a component of the affective and emotional processes of nociception due to its neuronal connections with the thalamus and amygdala ([40](#_page8_x42.00_y86.89)). Furthermore, a PET study showed that the degree of tonic pain was positively correlated with regional glucose metabolism in the insular cortex ([41](#_page8_x42.00_y115.89)). Therefore, insular hyperactivity may re  ect chronic pain associated with the emotional experiences of severe pain. Moreover, frontal perfusion
+
+increased slightly during treatment with ATX, which has a stimulant effect on catecholamine transmission in the prefrontal cortex ([42](#_page8_x42.00_y144.89)). As the insular cortex is also interrelated with the frontal lobe ([40](#_page8_x42.00_y86.89)), the changes in cerebral blood  ow-SPECT in this case suggest that ATX modulates the insular cortex activity through frontal lobe activation, which is maintained by GF and MP, leading to pain relief.
+
+Mutations in PKD1 were detected in this patient, which may have contributed to cyst formation in ADPKD. Polycystin-1, encoded by PKD1, forms complex ion channels and regulates intracellular Ca concentration ([1](#_page7_x42.00_y191.89)). Polycystin-1 is widely distributed in tissues throughout the body, but is particularly abundant in the brain, where it makes an important contribution to neurodevelopment ([43](#_page8_x42.00_y173.89)  [45](#_page8_x297.00_y116.89)). Mutations in PKD1 have been reported as a possible cause of epilepsy following a history of febrile seizures [(45](#_page8_x297.00_y116.89)). This patient had a history of febrile seizures at 5 years of age and epilepsy at 18 years, consistent with a previous study (the younger brother also had a PKD1 gene mutation, which caused epileptic seizures at 14 years of age). On day 1,139, when the patient s epilepsy was
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics)  [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al.
+
+[10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+untreated, she experienced a tonic clonic seizure when she took an English certi  cation examination, which aggravated her mental function and prevented her from studying for approximately two months. However, during the examination on day 1,594, one year after receiving anti-epileptic treatment, she successfully progressed through the three-month examination season without having a seizure and was accepted into college. The coexistence of febrile seizures and epilepsy should be noted in ADPKD, in which mutations in PKD1 account for approximately 85%  90% of cases.
+
+There were two limitations to this study. First, the epileptic seizure on day 1,139 occurred after the addition of MP on day 1,076; MP could have lowered the seizure threshold and induced the seizure ([46](#_page8_x297.00_y153.89)). However, MP was not discontinued because the patient requested it to continue owing to its bene  ts ([47](#_page8_x297.00_y181.89)). Second, the three evaluations of cerebral blood  ow in this case followed changes during the period of 15  18 years of age, and the possibility that the changes were not caused by drug therapy, but rather re  ected changes in blood  ow distribution with growth, cannot be ruled out. This should be taken into account when generalizing the results of this study.
+
+This case report showed that ADHD and ASD may coexist in patients with ADPKD, and that combination treatment with GF and MP can improve chronic back pain associated with ADPKD, while maintaining blood pressure within the appropriate range and improving cerebral blood  ow. Although the diagnosis of ADHD comorbid with ASD is easily missed, screening for ADHD may be important for the treatment of ADPKD since ADHD medications, such as GF and MP, can be administered if comorbidity is con  rmed. However, this is the only case report, describing an association between ADPKD and ADHD or ASD. Further studies are required to establish the relationship between these disorders and their treatment.
+
+5. Patient perspective
+
+Previously, the patient found it dif  cult to cope with being continuously told that the pain was a mental problem or that it should not hurt that much whenever she visited a hospital. However, after our intervention, the patient discovered that her pain was related to brain function impairments. The ADHD medication improved both her ADHD symptoms and pain. Her older and younger brothers also visited SK s outpatient clinic for ADHD assessment, and both were diagnosed with ADHD. The family s understanding of the siblings  ADHD symptoms enabled them to respond more appropriately to their behavior. The patient and her mother were grateful that the ADHD was discovered and treated at the hospital.
+
+Data availability statement
+
+The original contributions presented in the study are included in the article/supplementary Material, further inquiries can be directed to the corresponding author.
+
+Ethics statement
+
+The studies involving humans were approved by the Research Ethics Committee of Tokyo University Hospital (approval no. 3678). The studies were conducted in accordance with the local legislation and institutional requirements. Written informed consent was obtained from the patient and her parents for the publication of this case report and any potentially identi  able data included in this article.
+
+Author contributions
+
+SaK: Writing  original draft, Conceptualization, Formal Analysis, Funding acquisition, Investigation, Methodology, Project administration, Visualization, Writing  review & editing. ShK: Writing  original draft, Conceptualization, Investigation, Resources, Visualization, Writing  review & editing. MT: Writing  original draft, Conceptualization, Data curation, Formal Analysis, Funding acquisition, Investigation, Methodology, Visualization, Writing  review & editing. MF: Writing  review & editing, Conceptualization, Investigation. TM: Writing  review & editing, Data curation. KM: Writing review & editing, Conceptualization, Funding acquisition. NS: Writing  review & editing, Data curation, Visualization. MH: Writing  review & editing, Resources, Supervision. TM: Writing  review & editing, Supervision, Visualization. SN: Writing  review & editing, Supervision. KU: Writing  review & editing, Supervision.
+
+Funding
+
+The author(s) declare  nancial support was received for the research, authorship, and/or publication of this article.
+
+This study was supported by a Grant-in-Aid for Scienti  c Research (C) from the Japan Society for the Promotion of Science (Grant number: 20K07755).
+
+Acknowledgments
+
+We would like to thank Editage [(www.editage.com](http://www.editage.com)) for English language editing.
+
+Con  ict of interest
+
+The authors declare that the research was conducted in the absence of any commercial or  nancial relationships that could be construed as a potential con  ict of interest.
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics) 8 [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al.
+
+[10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+Publisher s note
+
+All claims expressed in this article are solely those of the authors and do not necessarily represent those of their af  liated
+
+References
+
+1. Mochizuki<a name="_page7_x42.00_y191.89"></a> T, Tsuchiya K, Nitta K. Autosomal dominant polycystic kidney
+
+<a name="_page7_x297.00_y191.89"></a>disease: recent advances in pathogenesis and potential therapies.Clin Exp Nephrol. (2013) 17(3):317  26. [doi: 10.1007/s10157-012-0741-0](https://doi.org/10.1007/s10157-012-0741-0)
+
+2. Solazzo<a name="_page7_x42.00_y219.89"></a> A, Testa F, Giovanella S, Busutti M, Furci L, Carrera P, et al. The
+
+<a name="_page7_x297.00_y219.89"></a>prevalence of autosomal dominant polycystic kidney disease (ADPKD): a meta- analysis of European literature and prevalence evaluation in the Italian province of Modena suggest that ADPKD is a rare and underdiagnosed condition. PLoS One. (2018) 13(1):e0190430.[ doi: 10.1371/journal.pone.0190430](https://doi.org/10.1371/journal.pone.0190430)
+
+3. van<a name="_page7_x42.00_y263.89"></a> Luijk F, Gansevoort RT, Blokzijl H, Groen GJ, de Haas RJ, Leliveld AM, et al.
+
+Multidisciplinary management of chronic refractory pain in autosomal dominant<a name="_page7_x297.00_y267.89"></a>polycystic kidney disease.Nephrol Dial Transplant. (2023) 38(3):618  29. [doi: 10. 1093/ndt/gfac158](https://doi.org/10.1093/ndt/gfac158)
+
+4. Shteinberg<a name="_page7_x42.00_y299.89"></a> M, Haq IJ, Polineni D, Davies JC. Cystic  brosis. Lancet. (2021) 397
+
+(10290):2195  211.[ doi: 10.1016/S0140-6736(20)32542-3](https://doi.org/10.1016/S0140-6736\(20\)32542-3)
+
+5. <a name="_page7_x297.00_y303.89"></a>Georgiopoulos AM, Friedman D, Porter EA, Krasner A, Kakarala SP, Glaeser BK,
+
+et al. Screening for ADHD in adults with cystic  brosis: prevalence, health-related quality of life, and adherence.J Cyst Fibros. (2018) 17(2):276  80. [doi: 10.1016/j.jcf. 2017.08.011](https://doi.org/10.1016/j.jcf.2017.08.011)
+
+6. Cohen-Cymberknoh M, Tanny T, Breuer O, Blau H, Mussaf  H, Kadosh D, et al.
+
+Attention de  cit hyperactivity disorder symptoms in patients with cystic  brosis. J Cyst Fibros. (2018) 17(2):281  5. [doi: 10.1016/j.jcf.2017.11.020](https://doi.org/10.1016/j.jcf.2017.11.020)
+
+7. Georgiopoulos AM, Hua LL. The diagnosis and treatment of attention de  cit-
+
+hyperactivity disorder in children and adolescents with cystic  brosis: a retrospective study. Psychosomatics. (2011) 52(2):160  6. [doi: 10.1016/j.psym.2010.12.01](https://doi.org/10.1016/j.psym.2010.12.016)6
+
+8. Cohen-Cymberknoh M, Dimand I, Tanny T, Blau H, Mussaf  H, Kadosh D, et al.
+
+The association between attention-de  cit-hyperactivity-disorder (ADHD) symptoms and disease severity in people with cystic  brosis (pwCF). J Cyst Fibros. (2023) 22 (4):772  6. [doi: 10.1016/j.jcf.2023.04.004](https://doi.org/10.1016/j.jcf.2023.04.004)
+
+9. Spitzer N, Legare TB, Patel P, Toselli N, Livingston F. The prevalence and effect of
+
+comorbid cystic  brosis and attention de  cit hyperactivity disorders on hospitalizations: a retrospective analysis.Cureus. (2018) 10(7):e3048.[ doi: 10.7759/ cureus.3048](https://doi.org/10.7759/cureus.3048)
+
+10. Skieterska K, Rondou P, Van Craenenbroeck K. Dopamine D4 receptor
+
+ubiquitination. Biochem Soc Trans. (2016) 44(2):601  5. [doi: 10.1042/BST20150281](https://doi.org/10.1042/BST20150281)
+
+11. Lukacs<a name="_page7_x42.00_y503.89"></a> GL, Verkman AS. CFTR: folding, misfolding and correcting the  F508
+
+conformational defect. Trends Mol Med. (2012) 18(2):81  91. [doi: 10.1016/j.molmed.2011.10.003](https://doi.org/10.1016/j.molmed.2011.10.003)
+
+12. <a name="_page7_x297.00_y511.89"></a>Harris<a name="_page7_x42.00_y531.89"></a> PC, Torres VE. Polycystic kidney disease, autosomal dominant; 2002
+
+[updated Sep 29 2022]. Available at:[ https://pubmed.ncbi.nlm.nih.gov/20301424/](https://pubmed.ncbi.nlm.nih.gov/20301424/)<a name="_page7_x297.00_y539.89"></a>(Cited October 13, 2023).
+
+13. Jensen<a name="_page7_x42.00_y559.89"></a> MP, Karoly P. Self-report scales and procedures for assessing pain in
+
+adults. In: Turk DC, Melzack R, editors. Handbook of pain assessment. 3rd ed. New York: The Guilford Press (2011). p. 19  44.
+
+14. Salaf<a name="_page7_x42.00_y587.89"></a>  F, Stancati A, Silvestri CA, Ciapetti A, Grassi W. Minimal clinically
+
+important changes in chronic musculoskeletal pain intensity measured on a<a name="_page7_x297.00_y595.89"></a>numerical rating scale.Eur J Pain. (2004) 8(4):283  91.[ doi: 10.1016/j.ejpain.2003.09.00](https://doi.org/10.1016/j.ejpain.2003.09.004)4
+
+15. Balestroni<a name="_page7_x42.00_y615.89"></a> G, Bertolotti G. EuroQol-5D (EQ-5D): an instrument for measuring
+
+quality of life. Monaldi Arch Chest Dis. (2012) 78(3):155  9. [doi: 10.4081/monaldi.2012.121](https://doi.org/10.4081/monaldi.2012.121)
+
+16. <a name="_page7_x297.00_y623.89"></a>Suzuki H, Aono S, Inoue S, Imajo Y, Nishida N, Funaba M, et al. Clinically
+
+signi  cant changes in pain along the pain intensity numerical rating scale in patients with chronic low back pain. PLoS One. (2020) 15(3):e0229228.[ doi: 10.1371/journal.pone.0229228](https://doi.org/10.1371/journal.pone.0229228)
+
+17. <a name="_page7_x297.00_y659.89"></a>Zigmond AS, Snaith RP. The hospital anxiety and depression scale.Acta
+
+Psychiatr Scand. (1983) 67(6):361  70. [doi: 10.1111/j.1600-0447.1983.tb09716.x](https://doi.org/10.1111/j.1600-0447.1983.tb09716.x)
+
+18. Bjelland I, Dahl AA, Haug TT, Neckelmann D. The validity of the hospital
+
+anxiety and depression scale. An updated literature review.J Psychosom Res. (2002) 52(2):69  77. [doi: 10.1016/s0022-3999(01)00296-3](https://doi.org/10.1016/s0022-3999\(01\)00296-3)
+
+19. Puhan<a name="_page7_x42.00_y729.89"></a> MA, Frey M, B chi S, Sch nemann HJ. The minimal important
+
+difference of the hospital anxiety and depression scale in patients with chronic<a name="_page7_x297.00_y731.89"></a>obstructive pulmonary disease. Health Qual Life Outcomes. (2008) 6:46.[ doi: 10. 1186/1477-7525-6-46](https://doi.org/10.1186/1477-7525-6-46)
+
+20. Sullivan MJL, Bishop SR, Pivik J. The pain catastrophizing scale: development
+
+and validation. Psychol Assess. (1995) 7(4):524  32. [doi: 10.1037/1040-3590.7.4.524](https://doi.org/10.1037/1040-3590.7.4.524)
+
+organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.
+
+21. American Psychiatric Association. Section II: Diagnostic criteria and codes .
+
+diagnostic and statistical manual of mental disorders. 5th ed Arlington, VA: American Psychiatric Publishing (2013). 31  781.
+
+22. Conners CK. Conners. 3rd ed [manual]: Multi-health systems. North
+
+Tonawanda, NY: Minnesota Historical Society Assessments (2008).
+
+23. Antshel<a name="_page7_x297.00_y239.89"></a> KM, Russo N. Autism spectrum disorders and ADHD: overlapping
+
+phenomenology, diagnostic issues, and treatment considerations. Curr Psychiatry Rep. (2019) 21(5):34.[ doi: 10.1007/s11920-019-1020-5](https://doi.org/10.1007/s11920-019-1020-5)
+
+24. Yoshida Y, Uchiyama T. The clinical necessity for assessing attention de  cit/
+
+hyperactivity disorder (AD/HD) symptoms in children with high-functioning pervasive developmental disorder (PDD). Eur Child Adolesc Psychiatry. (2004) 13 (5):307  14. [doi: 10.1007/s00787-004-0391-1](https://doi.org/10.1007/s00787-004-0391-1)
+
+25. Kasahara S, Takahashi K, Matsudaira K, Sato N, Fukuda KI, Toyofuku A, et al.
+
+Diagnosis and treatment of intractable idiopathic orofacial pain with attention- <a name="_page7_x42.00_y319.89"></a>de  cit/hyperactivity disorder. Sci Rep. (2023) 13(1):1678.[ doi: 10.1038/s41598-023](https://doi.org/10.1038/s41598-023-28931-3)- [28931-3](https://doi.org/10.1038/s41598-023-28931-3)
+
+26. Kasahara S, Niwa SI, Matsudaira K, Sato N, Oka H, Yamada Y. Attention-de  cit/
+
+hyperactivity disorder and chronic pain. Psychosom Med. (2020) 82(3):346  7. [doi: 10. 1097/PSY.0000000000000789](https://doi.org/10.1097/PSY.0000000000000789)
+
+27. Kasahara S, Takao C, Matsudaira K, Sato N, Tu TTH, Niwa SI, et al. Case report:
+
+treatment of persistent atypical odontalgia with attention de  cit hyperactivity disorder <a name="_page7_x42.00_y383.89"></a>and autism spectrum disorder with risperidone and atomoxetine. Front Pain Res (Lausanne). (2022) 3:926946.[ doi: 10.3389/fpain.2022.926946](https://doi.org/10.3389/fpain.2022.926946)
+
+28. Kasahara S, Kato Y, Takahashi M, Matsudaira K, Sato N, Niwa SI, et al. Case report:
+
+<a name="_page7_x42.00_y411.89"></a>remission of chronic low back pain and oral dysesthesia comorbid with attention de  cit/ hyperactivity disorder by treatment with atomoxetine and pramipexole. Front Pain Res (Lausanne). (2023) 4:1159134.[ doi: 10.3389/fpain.2023.115913](https://doi.org/10.3389/fpain.2023.1159134)4
+
+29. Kasahara S, Takahashi M, Morita T, Matsudaira K, Sato N, Momose T, et al.
+
+<a name="_page7_x42.00_y447.89"></a>Case report: atomoxetine improves chronic pain with comorbid post-traumatic stress disorder and attention de  cit hyperactivity disorder. Front Psychiatry. (2023) 14:1221694.[ doi: 10.3389/fpsyt.2023.1221694](https://doi.org/10.3389/fpsyt.2023.1221694)
+
+30. Kasahara S, Kato Y, Takahashi K, Matsudaira K, Sato N, Fukuda KI, et al.
+
+<a name="_page7_x42.00_y483.89"></a>Improvement in persistent idiopathic facial pain with comorbid ADHD using the combination of a dopamine system stabilizer and psychostimulant: a case report. Clin Case Rep. (2023) 11(6):e7552.[ doi: 10.1002/ccr3.7552](https://doi.org/10.1002/ccr3.7552)
+
+31. Zain E, Sugimoto A, Egawa J, Someya T. Case report: methylphenidate improved
+
+chronic pain in an adult patient with attention de  cit hyperactivity disorder. Front Psychiatry. (2023) 14:1091399.[ doi: 10.3389/fpsyt.2023.1091399](https://doi.org/10.3389/fpsyt.2023.1091399)
+
+32. Kasahara S, Matsudaira K, Sato N, Niwa SI. Attention-De  cit/hyperactivity
+
+disorder and centralized pain: a review of the case of john F. Kennedy.Clin Case Rep. (2022) 10(10):e6422.[ doi: 10.1002/ccr3.6422](https://doi.org/10.1002/ccr3.6422)
+
+33. KasaharaS,NiwaSI,MatsudairaK,SatoN,OkaH,FujiiT,etal.Highattention-de  cit/
+
+hyperactivity disorder scale scores among patients with persistent chronic nonspeci  c low back pain. Pain Phys. (2021) 24(3):E299  307.[ doi: 10.36076/ppj.2021/24/E29](https://doi.org/10.36076/ppj.2021/24/E299)9
+
+34. Kasahara S, Matsudaira K, Sato N, Niwa SI. Pain and attention-de  cit/
+
+hyperactivity disorder: the case of margaret mitchell. Psychosom Med. (2021) 83 (5):492  3. [doi: 10.1097/PSY.0000000000000947](https://doi.org/10.1097/PSY.0000000000000947)
+
+35. Gimpel C, Bergmann C, Bockenhauer D, Breysem L, Cadnapaphornchai MA,
+
+Cetiner M, et al. International consensus statement on the diagnosis and management of autosomal dominant polycystic kidney disease in children and young <a name="_page7_x42.00_y643.89"></a>people. Nat Rev Nephrol. (2019) 15(11):713  26. [doi: 10.1038/s41581-019-0155-](https://doi.org/10.1038/s41581-019-0155-2)2
+
+36. McCracken JT, McGough JJ, Loo SK, Levitt J, Del Homme M, Cowen J, et al.
+
+Combined stimulant and guanfacine administration in attention-de  cit/hyperactivity disorder: a controlled, comparative study. J Am Acad Child Adolesc Psychiatry. <a name="_page7_x42.00_y679.89"></a>(2016) 55(8):657  666.e1.[ doi: 10.1016/j.jaac.2016.05.015](https://doi.org/10.1016/j.jaac.2016.05.015)
+
+37. Wilens<a name="_page7_x297.00_y695.89"></a> TE, Bukstein O, Brams M, Cutler AJ, Childress A, Rugino T, et al. A
+
+<a name="_page7_x42.00_y700.89"></a>controlled trial of extended-release guanfacine and psychostimulants for attention- de  cit/hyperactivity disorder. J Am Acad Child Adolesc Psychiatry. (2012) 51 (1):74  85.e2.[ doi: 10.1016/j.jaac.2011.10.012](https://doi.org/10.1016/j.jaac.2011.10.012)
+
+38. Apkarian AV, Bushnell MC, Treede RD, Zubieta JK. Human brain mechanisms
+
+of pain perception and regulation in health and disease. Eur J Pain. (2005) 9 (4):463  84. [doi: 10.1016/j.ejpain.2004.11.001](https://doi.org/10.1016/j.ejpain.2004.11.001)
+
+39. Legrain<a name="_page7_x297.00_y758.89"></a> V, Iannetti GD, Plaghki L, Mouraux A. The pain matrix reloaded: a
+
+<a name="_page7_x42.00_y766.89"></a>salience detection system for the body. Prog Neurobiol. (2011) 93(1):111  24. [doi: 10.1016/j.pneurobio.2010.10.005](https://doi.org/10.1016/j.pneurobio.2010.10.005)
+
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics) 9 [frontiersin.org](https://www.frontiersin.org/)
+Kasahara et al.
+
+[10.3389/fped.2023.1283823](https://doi.org/10.3389/fped.2023.1283823)
+
+40. Augustine<a name="_page8_x42.00_y86.89"></a> JR. Circuitry and functional aspects of the insular lobe in primates
+
+including humans. Brain Res Brain Res Rev. (1996) 22(3):229  44. [doi: 10.1016/ s0165-0173(96)00011-2](https://doi.org/10.1016/s0165-0173\(96\)00011-2)
+
+41. Schreckenberger<a name="_page8_x42.00_y115.89"></a> M, Siessmeier T, Viertmann A, Landvogt C, Buchholz HG,
+
+<a name="_page8_x297.00_y116.89"></a>Rolke R, et al. The unpleasantness of tonic pain is encoded by the insular cortex. Neurology. (2005) 64(7):1175  83. [doi: 10.1212/01.WNL.0000156353.17305.52](https://doi.org/10.1212/01.WNL.0000156353.17305.52)
+
+42. Robbins<a name="_page8_x42.00_y144.89"></a> TW, Arnsten AFT. The neuropsychopharmacology of fronto-executive
+
+function: monoaminergic modulation. Annu Rev Neurosci. (2009) 32:267  87.[ doi: 10.1146/annurev.neuro.051508.135535](https://doi.org/10.1146/annurev.neuro.051508.135535)
+
+43. <a name="_page8_x297.00_y153.89"></a>Fagerberg<a name="_page8_x42.00_y173.89"></a> L, Hallstr m BM, Oksvold P, Kampf C, Djureinovic D, Odeberg J,
+
+et al. Analysis of the human tissue-speci  c expression by genome-wide integration<a name="_page8_x297.00_y181.89"></a>of transcriptomics and antibody-based proteomics. Mol Cell Proteomics. (2014) 13 (2):397  406.[ doi: 10.1074/mcp.M113.035600](https://doi.org/10.1074/mcp.M113.035600)
+
+44. Stokely ME, Hwang SY, Hwang JY, Fan B, King MA, Inokuchi K, et al.
+
+Polycystin-1 can interact with homer 1/vesl-1 in postnatal hippocampal neurons.
+
+J Neurosci Res. (2006) 84(8):1727  37. [doi: 10.1002/jnr.21076](https://doi.org/10.1002/jnr.21076)
+
+45. Wang JY, Wang J, Lu XG, Song W, Luo S, Zou DF, et al. Recessive PKD1
+
+mutations are associated with febrile seizures and epilepsy with antecedent febrile seizures and the genotype-phenotype correlation. Front Mol Neurosci. (2022) 15:861159.[ doi: 10.3389/fnmol.2022.861159](https://doi.org/10.3389/fnmol.2022.861159)
+
+46. Stahl SM. 82. Methylphenidate (d, l). In: Stahl SM, editors.Prescriber s guide:
+
+Stahl s essential psychopharmacology. Cambridge, UK: Cambridge University Press (2020). p. 487  94.
+
+47. Brikell I, Chen Q, Kuja-Halkola R, D Onofrio BM, Wiggs KK, Lichtenstein P, et al.
+
+Medication treatment for attention-de  cit/hyperactivity disorder and the risk of acute seizures in individuals with epilepsy.Epilepsia. (2019) 60(2):284  93.[ doi: 10.1111/epi.1464](https://doi.org/10.1111/epi.14640)0
+[Frontiers in Pediatrics](https://www.frontiersin.org/journals/pediatrics) 10 [frontiersin.org](https://www.frontiersin.org/)

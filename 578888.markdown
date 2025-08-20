@@ -1,0 +1,156 @@
+﻿Attention-Decit/Hyperactivity Disorder and Centralized Pain: A review of the case of John F. Kennedy
+
+Satoshi Kasahara1, Ko Matsudaira1, Naoko Sato1, and Shin-Ichi Niwa2
+
+1The University of Tokyo Hospital
+
+2Fukushima Medical University Aizu Medical Center
+
+July 28, 2022
+
+Abstract
+
+John Fitzgerald Kennedy (JFK), the 35th President of the USA, had chronic low back pain deemed to be centralized pain. Reportedly, attention decit hyperactive disorder (ADHD) could associate with centralized pain. Based on his biographies, JFK could have had ADHD, being a plausible cause of pain that aicted him.
+
+Attention-Decit/Hyperactivity Disorder and Centralized Pain: A review of the case of John F. Kennedy
+
+Satoshi Kasahara, MD, PhD1,2\*; Ko Matsudaira, MD, PhD2,3; Naoko Sato, MA4; Shin-Ichi Niwa, MD, PhD5
+
+1Department of Anesthesiology and Pain Relief Center, The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan
+
+2Department of Pain Medicine, Fukushima Medical University School of Medicine, 1 Hikariga-oka, Fukushima City, Fukushima 960-1295, Japan
+
+3Department of Medical Research and Management for Musculoskeletal Pain, 22nd Century Medical and Research Center, The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan
+
+4Nursing Department, The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan 5Department of Psychiatry, Aizu Medical Center, Fukushima Medical University, 21-2 Maeda, Yazawa,
+
+Kawahigashi-machi, Aizuwakamatsu City, Fukushima 969-3492, Japan
+
+\*Corresponding Author : Satoshi Kasahara, MD, PhD
+
+Department of Anesthesiology and Pain Relief Center, The University of Tokyo Hospital, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-8655, Japan
+
+Phone: +81-3-3815-5411
+
+E-mail: namahage@king.odn.ne.jp
+
+Website: https://www.h.u-tokyo.ac.jp/
+
+Reprints will not be available from the author.
+
+Acknowledgments
+
+We would like to thank Editage (www.editage.com) for English language editing.
+
+Conicts of interest
+
+The Authors declare that there is no conict of interest. Funding
+
+This study was funded by the Japan Society for the Promotion of Science KAKENHI (Grant Number: JP20K07755). The sponsor has no role other than funding.
+
+Data availability
+
+The data that supports the results of this paper are all based on ocially published material and descriptions in publicly available biographies.
+
+Consent statement
+
+Informed consent for patient information to be published in this article was not obtained because we have dealt with only already published historical data in this case report. There is nothing in this paper that would harm the human rights of the patient.
+
+Attention-Decit/Hyperactivity Disorder and Centralized Pain: A review of the case of John F. Kennedy
+
+Abstract
+
+Rationale : A previous study reported Mr. A who had chronic low back pain (LBP) as a typical patient of centralized pain. John Fitzgerald Kennedy (JFK, 1917-1963), the 35th President of the USA, shares a surprisingly similar history to Mr. A. JFK also had chronic LBP (which contributed to his death), centralized pain, and various medical problems such as irritable bowel syndrome (IBS). JFK's biographies are lled with tales of the President's inattention and hyperactivity. In recent years, it has been reported that attention decit hyperactive disorder (ADHD) is associated with centralized pain and chronic LBP, and it is thought that JFK had ADHD characteristics. This article provides a literature review of JFK's potential diagnosis of ADHD.
+
+Methods : Based on Kennedy's biographies, we identied episodes in JFK's life suggestive of ADHD as specied in the DSM-5.
+
+Results : JFK could have had ADHD of the combined type.
+
+Conclusion : ADHD has been suggested to be associated with central nervous system dysfunction in chronic pain. In addition to LBP, JFK suered from IBS, insomnia, malabsorption, hypothyroidism, and allergies, which are all physical disorders associated with ADHD. ADHD appears to be a plausible cause of the numerous illnesses that aicted JFK.
+
+Keywords : John Fitzgerald Kennedy, centralized pain, ADHD, low back pain, irritable bowel syndrome Introduction
+
+Lumley et al.1 reported on psychotherapy for centralized pain and presented the case of Mr. A who had chronic low back pain (LBP), a typical case of centralized pain. Mr. A. was a middle-aged man who had developed LBP 7 years earlier while exercising, without any apparent injury. Although neurological examination revealed no impairment, he had a L4{L5 fusion and later developed a sacroiliac joint fusion; however, he continued to have signicant pain. Mr. A.'s parents had high expectations of him. He described himself as a sensitive child who worried that he was not good enough. He was often anxious and had stomach aches before school presentations or due to fear of disappointing his parents, particularly his father. John Fitzgerald Kennedy (JFK, 1917{1963), the 35th President of the United States of America, has a surprisingly similar history to Mr. A. JFK also had chronic LBP, considered centralized pain,2 and various other medical issues. He bore unusually high expectations from his parents, especially his father, and was not good at expressing his feelings.3
+
+Since childhood, JFK continuously suered from several diseases, such as irritable bowel syndrome (IBS), malabsorption, adrenal insuciency, hypothyroidism, chronic prostatitis, allergies, and insomnia.3 The most disquieting condition was LBP, which also contributed to his death.3 JFK's LBP started in 1937, which
+
+developed during football, although a specic cause for his pain was never identied. It aggravated with stress, and it did not respond to several analgesics, including codeine. Despite undergoing four lumbar spine surgeries, including L4/L5 laminectomy, lumbosacral and sacroiliac fusion, JFK's LBP exacerbated rather than improved. At the time of JFK's assassination in Dallas in 1963, when the rst bullet struck him in the back of the neck, his back brace held him erect, allowing the second and fatal bullet to strike the back of his head.3
+
+However, according to the nal report of the House Select Committee on Assassinations, there were other anthropogenic factors that contributed to Kennedy's assassination.4 Despite being aware of the danger of
+
+assassination and warnings from people around him, JFK chose not to attach a protective bubble-top to the convertible, making it easier for the sniper to take aim. This kind of impulsive tendency was often observed during his early childhood and contributed to his promiscuous behavior even within the White House.3,5,6
+
+Attention decit hyperactive disorder (ADHD) is a development disorder associated with central nervous system (CNS) dysfunction and is classied into predominantly inattentive, predominantly hyperactive- impulsive, and combined types. JFK's biographies are lled with tales of the President's inattention and hyperactivity. In recent years, ADHD has been found to be associated with centralized pain and chronic LBP.7-9 Moreover, it is believed that JFK had ADHD characteristics.10 This article, based on his biogra- phies, provides a literature review of JFK's potential diagnosis of ADHD, and it discusses JFK's medical problems, including centralized pain and ADHD.
+
+Methods
+
+JFK was depicted as a lively man, full of energy; he forced himself to act this way. In reality, he suered from poor health; the details of his ailments remained a secret until 2001 (at the request of the Kennedy family) when the medical archives of the Kennedy library were opened for public scrutiny.
+
+Kennedy's biographer Robert Dallek chose Dr. Jerey Kelman, a specialist in internal medicine and physiol- ogy, to accompany him, along with Dr. Bert E Park, a neurosurgeon and the author of The Impact of Illness on World Leaders,11 to examine all records from 1955 through 1963, reading medical reports and several documents. With the help of these records and documents, he reconstructed JFK's clinical history in his biographies.3,12 Dallek's biography of JFK has therefore been cited in several medical studies recently.2,13,14
+
+James MacGregor Burns was a Democratic nominee in Massachusetts's rst congressional district who pub- lished a biography of JFK in 1959 to determine whether JFK had the qualications of a president.15 Burns'
+
+biography of JFK was written while JFK was alive and became the presidential candidate, under the con- dition that Burns would have complete and unrestricted access to his ocial and personal les, with JFK's consent and assistance from his oce and aides. Burns interviewed JFK's wife, parents, family members, teachers, assistants, political supporters, political opponents, and many others. Burns had full access to his les of correspondence, legislative records, family records, and such from the past, as the bibliographical notes explain in greater detail. Burns' biography is based largely on these data and has the most detailed records of JFK's developmental and behavioral characteristics; therefore, it has been cited as an important source of developmental and medical research in the past.16,17
+
+According to the diagnostic criteria outlined in the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5),18,19 a diagnosis of adult ADHD is made by at least ve of nine symptoms of inat-
+
+tention and/or at least ve of nine symptoms of hyperactivity/impulsivity in a person older than 17 years of age. Through our review,3,15 we identied episodes in JFK's life that are suggestive of the specic symptoms
+
+of inattention and hyperactivity/impulsiveness based on his biographies by Dallek and Burns, which appears to be appropriate for this study.
+
+Observations
+
+Several factors indicate that JFK experienced problems with attention, including inattention related to work- related activities (DSM-5 inattention criterion a), diculty in sustaining attention to tasks (criterion b), being dreamy or preoccupied (criterion c), not following through on instructions in the workplace (criterion d), having diculty keeping belongings in order and poor time management (criterion e), avoiding tasks requiring sustained mental eort (criterion f), often losing things (criterion g), and frequent forgetfulness (criterion i). Several examples can be quoted as follows: JFK's thesis had \many typographical errors and was English diction defective" (a).3 \His lack of diligence in his studies; or, let us say, lack of `ght' in trying to do well in those subjects that didn't happen to interest him...."(b).3 \He has the intellectual's type of absent-mindedness." He \breaks o a conversation with a sta aide, perhaps in the middle of his own sentence, to reect for long moments on a dierent subject" (c).15 \He did not feel that he had to live by the ordinary rules governing everyone else. He was always arriving late for meals and classes, setting his own pace, taking the less-traveled path" (d).3 \Jack's sloppiness was seen as symbolic of his disorderliness in almost all of his organization projects." Jack keeps appointments late. \He was not much for planning ahead" (e).3 \Jack studies at the last minute" (f).3 \He showed early a trait that baes his oce sta today|an almost photographic memory for correspondence, conversations, and historical fact, but an almost total absent-mindedness about where he has mislaid speeches, books, and clothing" (g).15 \He has even overowed the bathtub, as was his boyhood custom".3 \He forgets the little things around him because he is preoccupied with what appear to him bigger ones" (i).15
+
+Other descriptions indicate that he also had characteristics of hyperactivity and impulsivity, including often dgeting with his hands (a), often leaving his place or seeking fast-paced activity (b), often running about or feeling restless (c), always \on the go" acting as if \driven by a motor" (e), and diculty in waiting patiently (h). Specically, as he talked with visitors in his oce, Kennedy would dget with a pencil.15 \Kennedy sat tapping his front teeth with his thumb and running his hand through his hair." \Averell Harriman thought Kennedy was `less tense than when I saw him last, but his hands are still constantly in motion"'(a).3 He liked madcap drives to get to an airplane or dinner on time (b).15 \He hated to waste time; in the morning he would read a magazine while taking a bath and at the same time shave there, guiding his razor by glancing occasionally at a mirror set up on a bathtub tray" (c).15 \He was too much in a hurry, that he was going too far too fast, that he should pace himself better, that he should learn to take a breather. But the dynamo would not or could not slow down. He was always in the process of going or coming" (e).15 The Congressman hated to be late. \A stop for a train, an unnecessary delay, a buttonholing admirer would tauten Kennedy's face and send him into short tirades back in the car" (h).15
+
+Considering the above descriptions of JFK (some of which indicate his mannerisms even before 12 years of age), we believe that JFK met several diagnostic criteria for ADHD outlined in the DSM-5; these included 8/9 items (a, b, c, d, e, f, g, and i) from the subcategory \Inattention" and 5/9 items (a, b, c, e, and h) from the subcategory \Hyperactivity/impulsivity" in item A of the ADHD section in DSM-5. This could be considered ADHD of the combined type.
+
+Conclusions
+
+To the best of our knowledge, this study is the rst report to conrm the possibility of JFK's diagnosis of ADHD in line with valid diagnostic criteria. However, ADHD did not prevent JFK from achieving success because he was able to surround himself with competent, detail-oriented people (principally, his brother, Robert, who had the exact opposite personality to JFK), and he was willing to delegate to them both responsibility and authority.10 Although the concept of ADHD had not existed during his lifetime, JFK preferred the central stimulant amphetamine for pain management,3 which, unintentionally, may have served as self-medication for his ADHD condition.
+
+Pinals et al.2 discussed that the presentation of pain, including LBP in JFK, was centralized and could be attributed to CNS dysfunction. CNS dysfunctions that cause centralized pain are assumed to be a common basis for disorders such as myofascial pain, failed back syndrome, bromyalgia, IBS, and chronic prostatitis, many of which could be identied in Kennedy's medical history. More recently, ADHD has been suggested to be associated with CNS dysfunction in chronic pain, and this pain can be improved by ADHD medication
+
+(methylphenidate and/or atomoxetine).7 In addition to pain disorders, conditions such as bromyalgia, IBS, insomnia, malabsorption, hypothyroidism, and allergies, which were present in JFK, are all physical disorders associated with ADHD.20Given this information, ADHD appears to be a plausible cause of the numerous illnesses that aicted JFK.
+
+Moreover, in a previous study,21 symptoms in patients with chronic pain, including persistent chronic non- specic LBP, improved with ADHD medications; it was found that the pain and ADHD symptoms of patients with chronic pain and comorbid ADHD tend to improve with ADHD treatment. The results showed that 35 of 110 patients (31.8%) with chronic pain at various sites, who were referred to a psychiatrist at a pain clinic, were nally diagnosed with ADHD. Of these 35 patients, 21 received adjusted ADHD medications (methylphenidate and/or atomoxetine). Twenty of the 21 medicated patients (95.5%) experienced an im- provement in their ADHD symptoms, and 14 of 21 patients (66.7%) experienced a simultaneous improvement in their pain symptoms, as evaluated using the numerical rating scale (NRS). The NRS scores of the 14 pa- tients decreased by 4.6 ± 2.6 points (64.7 ± 30.1%). Moreover, considering that there were only 7 patients with persistent chronic nonspecic LBP (among the 21 patients with chronic pain at various sites) who received adjusted medication, 7 of 7 (100%) experienced reduction in pain symptoms, as measured using the NRS (4.3 ± 2.6 points, 65.3 ± 28.2%).
+
+Additionally, Kennedy's son was diagnosed with ADHD,5,6 and numerous tragedies have been attributed to thrill-seeking behaviors in the Kennedy family, suggesting the possibility of genetic ADHD.5 On the positive side, such thrill-seeking behavior increases the likelihood of gaining spectacular success, as demonstrated by the Kennedy family's position in politics.5
+
+Furthermore, behind JFK's success, his continued anxiety and fear of rejection from his father, who forced him to become a politician like a surrogate doll, was one of the main conicts in JFK's life.3 As suggested
+
+by Lumley et al., JFK's centralized pain would have improved if he had been able to suciently resolve conicts by facilitating emotional processing, such as writing \an unsent letter" to his father.1
+
+The limitation of this study is that the ADHD diagnosis of JFK is a hypothetical diagnosis based on the description in the published literature, as the authors did not directly examine JFK.
+
+The President's Panel on Mental Retardation,22organized by Kennedy as one of his frontier policies, con- tributed to the creation of the term \developmental disability," which now includes ADHD in the United States Public Law.23 After 60 years, the seeds of his ideals have budded and borne ndings of a link between ADHD and centralized pain, and is about to pave the way for the treatment of centralized pain|a condition that he had suered from during his lifetime.
+
+Acknowledgments
+
+We would like to thank Editage (www.editage.com) for English language editing.
+
+Conicts of interest
+
+The Authors declare that there is no conict of interest.
+
+Funding
+
+This study was funded by the XXX (Grant Number: XXX). The sponsor has no role other than funding. Data availability
+
+The data that supports the results of this paper are all based on ocially published material and descriptions in publicly available biographies.
+
+References
+
+1\. Lumley MA, Schubiner H. Psychological therapy for centralized pain: An integrative assessment and treatment model. Psychosom Med. 2019;81:114-124. 2. Pinals RS, Hassett AL. Reconceptualizing John F. Kennedy's chronic low back pain. Reg Anesth Pain Med. 2013;38:442-446. 3. Dallek R. An Unnished Life:
+
+John F. Kennedy, 1917{1963. 1st ed. New York: Little, Brown, and Co.; 2003. 4. U.S. Congress House, Select Committee on Assassinations. Report of the Select Committee on Assassinations of the U.S; part 1-b. House of Representatives. 95th Cong., 2nd Sess. House Report No. 95-1828, March 29, 1979. Wa- shington: GPO. 5. Klein E. The Kennedy Curse: Why Tragedy Has Haunted America's First Family for 150 Years. 1st ed. New York: MacMillan; 2003:163-172. 6. Patterson J. The Kennedy Curse: The Shocking True Story of America's Most Famous Family. 1st ed. New York: Random House; 2020:58-133. 7. Kasa- hara S, Niwa SI, Matsudaira K, Sato N, Oka H, Yamada Y. Attention-decit/hyperactivity disorder and chronic pain. Psychosom Med. 2020;82:346-347. 8. Kasahara S, Matsudaira K, Sato N, Niwa SI. Pain and attention-decit/hyperactivity disorder: The case of Margaret Mitchell. Psychosom Med. 2021;83:492-493. 9. Kasahara S, Niwa SI, Matsudaira K, et al. High attention-decit/hyperactivity disorder scale scores among patients with persistent chronic nonspecic low back pain. Pain Phys. 2021;24:E299-E307. 10. Hartmann T. ADHD Secrets of Success: Coaching Yourself to Fulllment in the Business World. 1st ed. New York: SelectBooks, Inc.; 2002:50-51. 11. Park BE. The Impact of Illness on World Leaders. 1st ed. Philadelphia: University Pennsylvania Press; 1986. 12. Dallek R. The medical ordeals of JFK. Atl Mon. 2002;290:49-61. 13. Pait TG, Dowdy JT. John F. Kennedy's back: Chronic pain, failed surgeries, and the story of its ef- fects on his life and death. J Neurosurg Spine. 2017;27:247-255. 14. Macchia D, Lippi D, Bianucci R, Donell S. President John F Kennedy's medical history: Coeliac disease and autoimmune polyglandular syndrome type 2. Postgrad Med J. 2020;96:543-549. 15. MacGregor Burns J. John Kennedy: A Political Prole. 1st
+
+ed. New York: Open Road Media; 2016. 16. Gomez CF, Crispell KR. John F Kennedy and medical rese- arch. J Med Biogr. 1994;2:103-112. 17. Giglio JN. Growing up Kennedy: The role of medical ailments in
+
+the life of JFK, 1920-1957. J Fam Hist. 2006;31:358-385. 18. American Psychiatric Association. Diagnostic criteria and codes. In: Kupfer DJ and Regier DA (eds) Diagnostic and Statistical Manual of Mental Dis- orders. 5th ed. Arlington, VA: American Psychiatric Association; 2013: pp. 59-66. 19. Kooij JJ, Francken
+
+MH. Diagnostic Interview for ADHD in adults 2.0 (DIVA 2.0). 1st ed. Hague: DIVA Foundation; 2010. 20. Instanes JT, Klungsyr K, Halmy A, Fasmer OB, Haavik J. Adult ADHD and comorbid somatic disease:
+
+A systematic literature review. J Atten Disord. 2018;22:203-228. 21. Kasahara S, Okamura Y, Matsudaira K, et al. Diagnosis and treatment of attention-decit hyperactivity disorder in patients with chronic pain. Open J Psychiatr. 2017;7:261-275. 22. The President's Panel on Mental Retardation. Report of the Task For- ce on Law, https://mn.gov/mnddc/parallels2/pdf/60s/63/63-ROT-PPMR.pdf. (1963, accessed 9 December 2021). 23. The US. Department of Health, Education, and Welfare. Developmental Disabilities Services and Facilities Construction Act, Public Law 91{517. https://mn.gov/mnddc/dd~~ act/documents/DD~~ ACT/71- DDA-HEW.pdf. (1970, accessed 9 December 2021).
+6
